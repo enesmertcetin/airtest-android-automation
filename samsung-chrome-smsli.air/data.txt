@@ -1,0 +1,714 @@
+"model": "SM-G780G", "brand": "Samsung"}
+"model": "SM-S721B", "brand": "Samsung"}
+"model": "23021RAAEG", "brand": "Xiaomi"}
+"model": "23106RN0DA", "brand": "Xiaomi"}
+"model": "SM-G973F", "brand": "Samsung"}
+"model": "22101316G", "brand": "Xiaomi"}
+"model": "2311DRK48G", "brand": "Xiaomi"}
+"model": "SM-S901E", "brand": "Samsung"}
+"model": "M2007J3SG", "brand": "Xiaomi"}
+"model": "23117RA68G", "brand": "Xiaomi"}
+"model": "2209116AG", "brand": "Xiaomi"}
+"model": "M2003J15SC", "brand": "Xiaomi"}
+"model": "SM-A346E", "brand": "Samsung"}
+"model": "SM-S928B", "brand": "Samsung"}
+"model": "M2101K7BG", "brand": "Xiaomi"}
+"model": "SM-A556E", "brand": "Samsung"}
+"model": "M2101K6G", "brand": "Xiaomi"}
+"model": "MAR-LX1A", "brand": "Huawei/Honor"}
+"model": "Mi Note 10 Lite", "brand": "Xiaomi"}
+"model": "SM-S926B", "brand": "Samsung"}
+"model": "SM-A536E", "brand": "Samsung"}
+"model": "SM-N985F", "brand": "Samsung"}
+"model": "SM-S918B", "brand": "Samsung"}
+"model": "SM-F946B", "brand": "Samsung"}
+"model": "CPH2219", "brand": "Xiaomi"}
+"model": "SM-G990E", "brand": "Samsung"}
+"model": "Redmi Note 8 Pro", "brand": "Xiaomi"}
+"model": "2203129G", "brand": "Xiaomi"}
+"model": "M2103K19G", "brand": "Xiaomi"}
+"model": "TECNO CH6n", "brand": "TECNO"}
+"model": "Redmi 8", "brand": "Xiaomi"}
+"model": "Infinix X6880", "brand": "Infinix"}
+"model": "SM-S916B", "brand": "Samsung"}
+"model": "SM-A245F", "brand": "Samsung"}
+"model": "SM-A225F", "brand": "Samsung"}
+"model": "Infinix X6710", "brand": "Infinix"}
+"model": "SM-A528B", "brand": "Samsung"}
+"model": "2201117SG", "brand": "Xiaomi"}
+"model": "RMX3472", "brand": "OPPO/Realme"}
+"model": "21121119SG", "brand": "Xiaomi"}
+"model": "SM-A736B", "brand": "Samsung"}
+"model": "Infinix X6826C", "brand": "Infinix"}
+"model": "CPH2069", "brand": "OPPO/Realme"}
+"model": "22101316I", "brand": "Xiaomi"}
+ "model": "TB350FU", "brand": "Lenovo"}
+"model": "SM-M336B", "brand": "Samsung"}
+"model": "23078PND5G", "brand": "Xiaomi"}
+"model": "SM-A336E", "brand": "Samsung"}
+"model": "SM-S911B", "brand": "Samsung"}
+"model": "M2102J20SG", "brand": "Xiaomi"}
+"model": "ELE-L29", "brand": "Huawei/Honor"}
+"model": "SM-A217F", "brand": "Samsung"}
+"model": "TECNO CK7n", "brand": "TECNO"}
+"model": "V2247", "brand": "Xiaomi"}
+"model": "SNE-LX1", "brand": "Huawei/Honor"}
+"model": "SM-A920F", "brand": "Samsung"}
+"model": "samsung SM-S721B", "brand": "Xiaomi"}
+"model": "M2007J20CG", "brand": "Xiaomi"}
+"model": "STK-L21", "brand": "Xiaomi"}
+"model": "SM-M346B2", "brand": "Samsung"}
+"model": "TECNO KJ5n", "brand": "TECNO"}
+"model": "RMX3263", "brand": "OPPO/Realme"}
+"model": "S19 Max", "brand": "Generic/Unbranded"}
+"model": "RMX3191", "brand": "OPPO/Realme"}
+"model": "SM-A256E", "brand": "Samsung"}
+"model": "22120RN86G", "brand": "Xiaomi"}
+"model": "M2007J3SY", "brand": "Xiaomi"}
+"model": "CPH2095", "brand": "OPPO/Realme"}
+"model": "22101320G", "brand": "Xiaomi"}
+"model": "2201116PG", "brand": "Xiaomi"}
+"model": "CLT-L09", "brand": "Huawei/Honor"}
+"model": "Infinix X6817B", "brand": "Infinix"}
+"model": "Infinix X6871", "brand": "Infinix"}
+"model": "2201116TG", "brand": "Xiaomi"}
+"model": "TECNO KG8", "brand": "TECNO"}
+"model": "SM-J415F", "brand": "Samsung"}
+"model": "SM-G975F", "brand": "Samsung"}
+"model": "2306EPN60G", "brand": "Xiaomi"}
+"model": "SM-S921B", "brand": "Samsung"}
+"model": "M2103K19C", "brand": "Xiaomi"}
+"model": "SM-F721B", "brand": "Samsung"}
+"model": "SM-M515F", "brand": "Samsung"}
+"model": "SM-A145F", "brand": "Samsung"}
+"model": "2312DRA50G", "brand": "Xiaomi"}
+"model": "SM-S936B", "brand": "Samsung"}
+"model": "SM-G965F", "brand": "Samsung"}
+"model": "S19 Max 64GB", "brand": "Generic/Unbranded"}
+"model": "V2310", "brand": "Xiaomi"}
+ "model": "SM-A346E", "brand": "Samsung"}
+"model": "SM-A515F", "brand": "Samsung"}
+"model": "LE2115", "brand": "Xiaomi"}
+"model": "2107113SI", "brand": "Xiaomi"}
+"model": "SM-A155F", "brand": "Samsung"}
+"model": "22101320I", "brand": "Xiaomi"}
+"model": "SM-G988B", "brand": "Samsung"}
+"model": "SM-A137F", "brand": "Samsung"}
+"model": "RMX3710", "brand": "OPPO/Realme"}
+"model": "V2206", "brand": "Xiaomi"}
+"model": "SM-A720F", "brand": "Samsung"}
+"model": "SM-A546E", "brand": "Samsung"}
+"model": "V2352", "brand": "Xiaomi"}
+"model": "23090RA98G", "brand": "Xiaomi"}
+"model": "SM-A057F", "brand": "Samsung"}
+"model": "V2204", "brand": "Xiaomi"}
+"model": "S19 Max Pro S", "brand": "Generic/Unbranded"}
+"model": "SM-G990B", "brand": "Samsung"}
+"model": "24030PN60G", "brand": "Xiaomi"}
+"model": "SM-S711B", "brand": "Samsung"}
+"model": "Redmi Note 9S", "brand": "Xiaomi"}
+"model": "SM-G991B", "brand": "Samsung"}
+"model": "CPH2125", "brand": "Xiaomi"}
+"model": "2407FPN8EG", "brand": "Xiaomi"}
+"model": "Infinix X6525", "brand": "Infinix"}
+"model": "TECNO KJ6", "brand": "TECNO"}
+"model": "23124RA7EO", "brand": "Xiaomi"}
+"model": "2409BRN2CA", "brand": "Xiaomi"}
+"model": "24040RN64Y", "brand": "Xiaomi"}
+"model": "22071212AG", "brand": "Xiaomi"}
+"model": "REA-NX9", "brand": "Huawei/Honor"}
+"model": "SM-A705FN", "brand": "Samsung"}
+"model": "RMX3269", "brand": "OPPO/Realme"}
+"model": "SM-A105M", "brand": "Samsung"}
+"model": "23049PCD8G", "brand": "Xiaomi"}
+"model": "SM-A356E", "brand": "Samsung"}
+"model": "23090RA98I", "brand": "Xiaomi"}
+"model": "23076RN8DY", "brand": "Xiaomi"}
+"model": "RMX3630", "brand": "OPPO/Realme"}
+"model": "2312CRAD3C", "brand": "Xiaomi"}
+"model": "SM-N975F", "brand": "Samsung"}
+"model": "LM-X410.F", "brand": "LG"}
+"model": "SM-S908E", "brand": "Samsung"}
+"model": "V2109", "brand": "Xiaomi"}
+"model": "2201117TG", "brand": "Xiaomi"}
+"model": "RMX2040", "brand": "OPPO/Realme"}
+"model": "SM-M315F", "brand": "Samsung"}
+"model": "CPH2631", "brand": "OPPO/Realme"}
+"model": "S19 Max Pro S Edge", "brand": "Generic/Unbranded"}
+"model": "2201117PG", "brand": "Xiaomi"}
+"model": "TECNO CK6n", "brand": "TECNO"}
+"model": "Infinix X669", "brand": "Infinix"}
+"model": "SM-A525F", "brand": "Samsung"}
+"model": "RMX3311", "brand": "OPPO/Realme"}
+"model": "Redmi Note 9 Pro", "brand": "Xiaomi"}
+"model": "TECNO KF8", "brand": "TECNO"}
+"model": "SM-A315F", "brand": "Samsung"}
+"model": "Redmi Note 9 Pro Max", "brand": "Xiaomi"}
+"model": "SM-A047F", "brand": "Samsung"}
+"model": "22081212UG", "brand": "Xiaomi"}
+"model": "M2102K1G", "brand": "Xiaomi"}
+"model": "SM-G990B2", "brand": "Samsung"}
+"model": "RMX3834", "brand": "OPPO/Realme"}
+"model": "VIA A40", "brand": "VIA"}
+"model": "SM-G996B", "brand": "Samsung"}
+"model": "23053RN02A", "brand": "Xiaomi"}
+"model": "SM-A325F", "brand": "Samsung"}
+"model": "24116RACCG", "brand": "Xiaomi"}
+"model": "SM-A165F", "brand": "Samsung"}
+"model": "LE2110", "brand": "Xiaomi"}
+"model": "2406APNFAG", "brand": "Xiaomi"}
+"model": "JNY-LX1", "brand": "Huawei/Honor"}
+"model": "RMX3760", "brand": "OPPO/Realme"}
+"model": "VIA X30", "brand": "VIA"}
+"model": "SM-F741B", "brand": "Samsung"}
+"model": "220333QAG", "brand": "Xiaomi"}
+"model": "S19 Max Pro", "brand": "Generic/Unbranded"}
+"model": "Infinix X6837", "brand": "Infinix"}
+"model": "M2010J19SG", "brand": "Xiaomi"}
+"model": "22021211RG", "brand": "Xiaomi"}
+"model": "V2249", "brand": "Xiaomi"}
+"model": "TECNO CI6n", "brand": "TECNO"}
+"model": "P13 Blue MaxL 2021", "brand": "Xiaomi"}
+"model": "SM-G715FN", "brand": "Samsung"}
+"model": "M2012K10C", "brand": "Xiaomi"}
+"model": "VIA F30 Plus", "brand": "VIA"}
+"model": "SM-J510FN", "brand": "Samsung"}
+"model": "V2348", "brand": "Xiaomi"}
+"model": "CPH2159", "brand": "Xiaomi"}
+"model": "SM-A055F", "brand": "Samsung"}
+"model": "RMX3636", "brand": "OPPO/Realme"}
+"model": "SM-G610F", "brand": "Samsung"}
+"model": "CPH2205", "brand": "Xiaomi"}
+"model": "2303CRA44A", "brand": "Xiaomi"}
+"model": "Mi A3", "brand": "Xiaomi"}
+"model": "SM-A065F", "brand": "Samsung"}
+"model": "SM-A715F", "brand": "Samsung"}
+"model": "23053RN02Y", "brand": "Xiaomi"}
+"model": "A063", "brand": "Samsung"}
+"model": "CPH1951", "brand": "OPPO/Realme"}
+"model": "SM-G980F", "brand": "Samsung"}
+"model": "SM-G780F", "brand": "Samsung"}
+"model": "SM-S901B", "brand": "Samsung"}
+"model": "SM-A105G", "brand": "Samsung"}
+"model": "2201123G", "brand": "Xiaomi"}
+"model": "23108RN04Y", "brand": "Xiaomi"}
+"model": "RMX2030", "brand": "OPPO/Realme"}
+"model": "SM-G935F", "brand": "Samsung"}
+"model": "Infinix X678B", "brand": "Infinix"}
+"model": "RMX3771", "brand": "OPPO/Realme"}
+ "model": "2201116TG", "brand": "Xiaomi"}
+ "model": "SM-X110", "brand": "Samsung"}
+"model": "22101316UG", "brand": "Xiaomi"}
+"model": "SM-A710F", "brand": "Samsung"}
+"model": "TECNO KG5q", "brand": "TECNO"}
+"model": "SM-A256B", "brand": "Samsung"}
+"model": "RMX3231", "brand": "Xiaomi"}
+"model": "23122PCD1G", "brand": "Xiaomi"}
+"model": "2304FPN6DG", "brand": "Xiaomi"}
+"model": "TECNO LF7n", "brand": "TECNO"}
+"model": "2312FPCA6G", "brand": "Xiaomi"}
+"model": "MGA-LX9N", "brand": "Huawei/Honor"}
+"model": "SM-A135F", "brand": "Samsung"}
+"model": "Infinix X6831", "brand": "Infinix"}
+"model": "Redmi Note 8", "brand": "Xiaomi"}
+"model": "SM-G960F", "brand": "Samsung"}
+"model": "V2244", "brand": "Xiaomi"}
+"model": "SM-M225FV", "brand": "Samsung"}
+"model": "SM-A105F", "brand": "Samsung"}
+"model": "M2101K6I", "brand": "Xiaomi"}
+"model": "SM-F936B", "brand": "Samsung"}
+"model": "24115RA8EG", "brand": "Xiaomi"}
+"model": "S23 Pro Max", "brand": "Xiaomi"}
+"model": "P13 Blue Max Pro 2021", "brand": "Xiaomi"}
+"model": "Infinix X670", "brand": "Infinix"}
+"model": "SM-A127F", "brand": "Samsung"}
+"model": "21091116UG", "brand": "Xiaomi"}
+"model": "P13 Blue Max Pro", "brand": "Generic/Unbranded"}
+"model": "Infinix X693", "brand": "Infinix"}
+"model": "A142", "brand": "Samsung"}
+"model": "SM-A356B", "brand": "Samsung"}
+"model": "TECNO KG5k", "brand": "TECNO"}
+"model": "RMX3741", "brand": "OPPO/Realme"}
+"model": "Redmi K20 Pro", "brand": "Xiaomi"}
+"model": "SM-A750F", "brand": "Samsung"}
+"model": "SM-M146B", "brand": "Samsung"}
+"model": "2201116TI", "brand": "Xiaomi"}
+"model": "TECNO LE6h", "brand": "TECNO"}
+"model": "VIA X30 Plus", "brand": "VIA"}
+"model": "LE2101", "brand": "Xiaomi"}
+"model": "SM-G611F", "brand": "Samsung"}
+"model": "SM-S928W", "brand": "Samsung"}
+"model": "22101316C", "brand": "Xiaomi"}
+"model": "SM-A107F", "brand": "Samsung"}
+"model": "SM-A326B", "brand": "Samsung"}
+"model": "SM-N920C", "brand": "Samsung"}
+"model": "2107113SR", "brand": "Xiaomi"}
+"model": "21081111RG", "brand": "Xiaomi"}
+"model": "RMX3890", "brand": "OPPO/Realme"}
+"model": "2412DPC0AG", "brand": "Xiaomi"}
+"model": "moto g73 5G", "brand": "Motorola"}
+"model": "M2101K7AG", "brand": "Xiaomi"}
+"model": "2404ARN45A", "brand": "Xiaomi"}
+"model": "PPA-LX2", "brand": "Huawei/Honor"}
+"model": "Infinix X6528B", "brand": "Infinix"}
+"model": "SM-A305F", "brand": "Samsung"}
+"model": "SM-M236B", "brand": "Samsung"}
+"model": "SM-A235F", "brand": "Samsung"}
+"model": "SM-A035F", "brand": "Samsung"}
+"model": "A22", "brand": "Samsung"}
+"model": "Infinix X6833B", "brand": "Infinix"}
+"model": "SM-G781B", "brand": "Samsung"}
+"model": "SM-A310F", "brand": "Samsung"}
+"model": "TECNO LG6n", "brand": "TECNO"}
+"model": "SM-J730F", "brand": "Samsung"}
+"model": "Lenovo TB-7306F", "brand": "Lenovo"}
+"model": "TECNO CH6i", "brand": "TECNO"}
+"model": "CPH2067", "brand": "OPPO/Realme"}
+"model": "SM-G970F", "brand": "Samsung"}
+"model": "TECNO KI7", "brand": "TECNO"}
+"model": "SM-G998B", "brand": "Samsung"}
+"model": "M2004J19C", "brand": "Xiaomi"}
+"model": "CPH2333", "brand": "Xiaomi"}
+"model": "LE2123", "brand": "Xiaomi"}
+"model": "SM-S938B", "brand": "Samsung"}
+"model": "SM-G920F", "brand": "Samsung"}
+"model": "23129RAA4G", "brand": "Xiaomi"}
+ "model": "SM-X510", "brand": "Samsung"}
+"model": "2109119DG", "brand": "Xiaomi"}
+"model": "M2006C3LG", "brand": "Xiaomi"}
+"model": "V2333", "brand": "Xiaomi"}
+"model": "LG-M700", "brand": "LG"}
+"model": "RMX3201", "brand": "OPPO/Realme"}
+"model": "SM-J810F", "brand": "Samsung"}
+"model": "SM-F731B", "brand": "Samsung"}
+"model": "TECNO KJ7", "brand": "TECNO"}
+"model": "M2012K11AG", "brand": "Xiaomi"}
+"model": "SM-A505F", "brand": "Samsung"}
+"model": "CPH2363", "brand": "Xiaomi"}
+"model": "SM-A022F", "brand": "Samsung"}
+"model": "SM-A715W", "brand": "Samsung"}
+"model": "2201122G", "brand": "Xiaomi"}
+"model": "22095RA98C", "brand": "Xiaomi"}
+"model": "2201117SI", "brand": "Xiaomi"}
+"model": "VOG-L29", "brand": "Huawei/Honor"}
+"model": "2107113SG", "brand": "Xiaomi"}
+"model": "SM-A730F", "brand": "Samsung"}
+"model": "SM-A205F", "brand": "Samsung"}
+"model": "Mi 10", "brand": "Xiaomi"}
+"model": "SM-F711B", "brand": "Samsung"}
+"model": "CPH2603", "brand": "OPPO/Realme"}
+"model": "TECNO KH7n", "brand": "TECNO"}
+"model": "Mi 9T", "brand": "Xiaomi"}
+"model": "2201116SG", "brand": "Xiaomi"}
+"model": "SM-M526BR", "brand": "Samsung"}
+"model": "TECNO CL6", "brand": "TECNO"}
+"model": "SM-N976B", "brand": "Samsung"}
+"model": "2409BRN2CY", "brand": "Xiaomi"}
+"model": "SM-F956B", "brand": "Samsung"}
+"model": "V2342", "brand": "Xiaomi"}
+"model": "SM-S911W", "brand": "Samsung"}
+"model": "SM-N986B", "brand": "Samsung"}
+"model": "MAR-LX1M", "brand": "Huawei/Honor"}
+ "model": "VIA S50", "brand": "VIA"}
+"model": "ELI-NX9", "brand": "Huawei/Honor"}
+"model": "SM-M215F", "brand": "Samsung"}
+"model": "TECNO KL5n", "brand": "TECNO"}
+"model": "2312DRA50I", "brand": "Xiaomi"}
+"model": "22101316UP", "brand": "Xiaomi"}
+"model": "23127PN0CG", "brand": "Xiaomi"}
+"model": "SM-A045F", "brand": "Samsung"}
+"model": "CPH1941", "brand": "OPPO/Realme"}
+"model": "TECNO KI5q", "brand": "TECNO"}
+"model": "Pixel 7", "brand": "Google"}
+"model": "23129RN51X", "brand": "Xiaomi"}
+"model": "V2202", "brand": "Xiaomi"}
+"model": "SM-N770F", "brand": "Samsung"}
+"model": "Redmi Note 4", "brand": "Xiaomi"}
+"model": "V2205", "brand": "Xiaomi"}
+"model": "STK-LX1", "brand": "Huawei/Honor"}
+"model": "V2041", "brand": "Vivo"}
+"model": "Infinix X6731B", "brand": "Infinix"}
+"model": "22041219C", "brand": "Xiaomi"}
+ "model": "2304FPN6DC", "brand": "Xiaomi"}
+"model": "TECNO CH7n", "brand": "TECNO"}
+"model": "RNE-L01", "brand": "Huawei/Honor"}
+"model": "V2318", "brand": "Xiaomi"}
+ "model": "23117RA68G", "brand": "Xiaomi"}
+"model": "Mi A2", "brand": "Xiaomi"}
+ "model": "SM-G990B2", "brand": "Samsung"}
+"model": "SM-N980F", "brand": "Samsung"}
+"model": "RMX3930", "brand": "OPPO/Realme"}
+"model": "2311DRK48C", "brand": "Xiaomi"}
+"model": "TECNO LG7n", "brand": "TECNO"}
+"model": "TECNO BG7n", "brand": "TECNO"}
+"model": "SM-A556B", "brand": "Samsung"}
+"model": "M2011K2G", "brand": "Xiaomi"}
+"model": "SM-X110", "brand": "Samsung"}
+"model": "CPH2269", "brand": "Xiaomi"}
+"model": "23013PC75G", "brand": "Xiaomi"}
+"model": "LYA-L09", "brand": "Huawei/Honor"}
+"model": "SM-N960F", "brand": "Samsung"}
+"model": "TECNO LH7n", "brand": "TECNO"}
+ "model": "SM-N985F", "brand": "Samsung"}
+"model": "RMX1851", "brand": "OPPO/Realme"}
+"model": "RMX3842", "brand": "OPPO/Realme"}
+"model": "RMX3363", "brand": "OPPO/Realme"}
+"model": "SM-S908B", "brand": "Samsung"}
+"model": "SM-A207F", "brand": "Samsung"}
+"model": "TECNO CL8", "brand": "TECNO"}
+"model": "SM-A125F", "brand": "Samsung"}
+"model": "22041219I", "brand": "Xiaomi"}
+"model": "RMX3085", "brand": "OPPO/Realme"}
+"model": "TECNO AD9", "brand": "TECNO"}
+"model": "Mi 9T Pro", "brand": "Xiaomi"}
+"model": "FIG-LX1", "brand": "Huawei/Honor"}
+"model": "V2419", "brand": "Xiaomi"}
+"model": "SM-N986N", "brand": "Samsung"}
+"model": "22071219CG", "brand": "Xiaomi"}
+"model": "Mi A2 Lite", "brand": "Xiaomi"}
+"model": "mipo_M25", "brand": "Xiaomi"}
+"model": "Infinix X6850", "brand": "Infinix"}
+"model": "SM-S931B", "brand": "Samsung"}
+"model": "2211133G", "brand": "Xiaomi"}
+"model": "V2424", "brand": "Xiaomi"}
+"model": "Redmi Note 8T", "brand": "Xiaomi"}
+"model": "CPH1893", "brand": "OPPO/Realme"}
+"model": "SM-N970F", "brand": "Samsung"}
+"model": "TECNO AD8", "brand": "TECNO"}
+"model": "220333QNY", "brand": "Xiaomi"}
+"model": "Redmi Note 7", "brand": "Xiaomi"}
+"model": "S19 Max Pro S Zoom", "brand": "Generic/Unbranded"}
+"model": "A48", "brand": "Samsung"}
+"model": "21061119DG", "brand": "Xiaomi"}
+"model": "SM-A156B", "brand": "Samsung"}
+"model": "Infinix X6817", "brand": "Infinix"}
+"model": "CPH2239", "brand": "Xiaomi"}
+"model": "SM-A226B", "brand": "Samsung"}
+"model": "moto g35 5G", "brand": "Motorola"}
+"model": "TECNO CI8n", "brand": "TECNO"}
+"model": "CPH2687", "brand": "OPPO/Realme"}
+"model": "moto g54 5G", "brand": "Motorola"}
+"model": "SM-A307FN", "brand": "Samsung"}
+"model": "TECNO BG6", "brand": "TECNO"}
+"model": "Mi Note 10 Pro", "brand": "Xiaomi"}
+ "model": "TB330FU", "brand": "Lenovo"}
+"model": "RMX2180", "brand": "Xiaomi"}
+"model": "CPH2701", "brand": "OPPO/Realme"}
+"model": "RMX3933", "brand": "OPPO/Realme"}
+"model": "Infinix X6515", "brand": "Infinix"}
+"model": "A27", "brand": "Samsung"}
+"model": "CPH1979", "brand": "OPPO/Realme"}
+"model": "CASPER_VIA_G1_Plus", "brand": "VIA"}
+"model": "2312DRAABG", "brand": "Xiaomi"}
+"model": "Infinix X6731", "brand": "Infinix"}
+"model": "SM-A336B", "brand": "Samsung"}
+"model": "ALI-NX1", "brand": "Huawei/Honor"}
+"model": "SM-S906B", "brand": "Samsung"}
+"model": "TECNO BF7n", "brand": "TECNO"}
+"model": "Pixel 8", "brand": "Google"}
+"model": "SM-M205F", "brand": "Samsung"}
+"model": "2210129SG", "brand": "Xiaomi"}
+"model": "SM-A505U1", "brand": "Samsung"}
+"model": "SM-J610F", "brand": "Samsung"}
+"model": "2203121C", "brand": "Xiaomi"}
+"model": "SM-A015F", "brand": "Samsung"}
+"model": "2311DRN14I", "brand": "Xiaomi"}
+"model": "24117RN76O", "brand": "Xiaomi"}
+ "model": "2405CRPFDG", "brand": "Xiaomi"}
+ "model": "SM-X200", "brand": "Samsung"}
+"model": "SM-A546B", "brand": "Samsung"}
+"model": "23021RAA2Y", "brand": "Xiaomi"}
+"model": "220333QPG", "brand": "Xiaomi"}
+"model": "24069PC21G", "brand": "Xiaomi"}
+"model": "SH-M24", "brand": "Xiaomi"}
+"model": "SM-A725F", "brand": "Samsung"}
+"model": "SM-M307FN", "brand": "Samsung"}
+ "model": "2209116AG", "brand": "Xiaomi"}
+"model": "CPH2021", "brand": "Xiaomi"}
+ "model": "21121119SG", "brand": "Xiaomi"}
+"model": "Pixel 6", "brand": "Google"}
+"model": "EML-L29", "brand": "Huawei/Honor"}
+"model": "M2006C3MG", "brand": "Xiaomi"}
+"model": "SM-G981B", "brand": "Samsung"}
+"model": "TECNO CK8n", "brand": "TECNO"}
+ "model": "2306EPN60G", "brand": "Xiaomi"}
+"model": "GM 5 Plus d", "brand": "OnePlus"}
+"model": "LE2117", "brand": "Xiaomi"}
+"model": "SM-N950F", "brand": "Samsung"}
+"model": "TECNO KG6p", "brand": "TECNO"}
+"model": "SM-F926B", "brand": "Samsung"}
+ "model": "SM-G990E", "brand": "Samsung"}
+"model": "2212ARNC4L", "brand": "Xiaomi"}
+"model": "GM1913", "brand": "OnePlus"}
+"model": "SM-A145P", "brand": "Samsung"}
+"model": "SM-C7000", "brand": "Samsung"}
+"model": "V2028", "brand": "Vivo"}
+"model": "Infinix X6836", "brand": "Infinix"}
+"model": "2201117TY", "brand": "Xiaomi"}
+"model": "RMX2170", "brand": "Xiaomi"}
+"model": "SM-N976N", "brand": "Samsung"}
+"model": "TECNO KE7", "brand": "TECNO"}
+"model": "2310FPCA4G", "brand": "Xiaomi"}
+"model": "Infinix X6860", "brand": "Infinix"}
+"model": "RMX3910", "brand": "OPPO/Realme"}
+"model": "YAL-L21", "brand": "Xiaomi"}
+"model": "SM-J510FQ", "brand": "Samsung"}
+ "model": "VIA_L30_0", "brand": "VIA"}
+"model": "CPH1931", "brand": "OPPO/Realme"}
+"model": "S19 Max Pro S 108 MP", "brand": "Generic/Unbranded"}
+"model": "SM-G925F", "brand": "Samsung"}
+"model": "SM-A536B", "brand": "Samsung"}
+"model": "TECNO KI5k", "brand": "TECNO"}
+ "model": "TECNO LG7n", "brand": "TECNO"}
+"model": "SM-G960W", "brand": "Samsung"}
+"model": "SM-G985F", "brand": "Samsung"}
+"model": "V2309", "brand": "Xiaomi"}
+"model": "M2101K9AG", "brand": "Xiaomi"}
+"model": "P13_Blue_Max", "brand": "Generic/Unbranded"}
+"model": "RMX3871", "brand": "OPPO/Realme"}
+"model": "A30", "brand": "Samsung"}
+"model": "VIA F30", "brand": "VIA"}
+"model": "2311FRAFDC", "brand": "Xiaomi"}
+"model": "M2101K7BNY", "brand": "Xiaomi"}
+"model": "A55", "brand": "Samsung"}
+"model": "Mi 10 Pro", "brand": "Xiaomi"}
+"model": "IN2023", "brand": "Xiaomi"}
+"model": "MI 9", "brand": "Xiaomi"}
+"model": "CPH2235", "brand": "Xiaomi"}
+"model": "TECNO CL7", "brand": "TECNO"}
+"model": "24117RN76E", "brand": "Xiaomi"}
+ "model": "SM-T970", "brand": "Samsung"}
+"model": "SM-J710FQ", "brand": "Samsung"}
+"model": "P13_Blue_Plus_2022", "brand": "Xiaomi"}
+"model": "Pixel 7a", "brand": "Google"}
+"model": "2207117BPG", "brand": "Xiaomi"}
+"model": "Infinix X6528", "brand": "Infinix"}
+"model": "CPH2113", "brand": "Xiaomi"}
+"model": "220233L2G", "brand": "Xiaomi"}
+"model": "CPH2009", "brand": "OPPO/Realme"}
+"model": "22041219G", "brand": "Xiaomi"}
+"model": "23113RKC6G", "brand": "Xiaomi"}
+"model": "NX721J", "brand": "Xiaomi"}
+"model": "V2111", "brand": "Xiaomi"}
+"model": "SM-G965U1", "brand": "Samsung"}
+ "model": "SM-P610", "brand": "Samsung"}
+"model": "2210132G", "brand": "Xiaomi"}
+"model": "A45", "brand": "Samsung"}
+"model": "RNE-L21", "brand": "Xiaomi"}
+"model": "M2103K19PG", "brand": "Xiaomi"}
+"model": "RMX3851", "brand": "OPPO/Realme"}
+"model": "M2002J9G", "brand": "Xiaomi"}
+"model": "CPH2109", "brand": "Xiaomi"}
+"model": "SM-S906E", "brand": "Samsung"}
+"model": "22126RN91Y", "brand": "Xiaomi"}
+"model": "SM-A115F", "brand": "Samsung"}
+"model": "ASUS_AI2205_D", "brand": "Xiaomi"}
+"model": "Infinix X6881", "brand": "Infinix"}
+"model": "BLA-L09", "brand": "Huawei/Honor"}
+"model": "2201116SC", "brand": "Xiaomi"}
+"model": "CLT-L29", "brand": "Huawei/Honor"}
+"model": "SM-A025F", "brand": "Samsung"}
+"model": "V2250", "brand": "Xiaomi"}
+"model": "Infinix X6532", "brand": "Infinix"}
+"model": "M2007J17G", "brand": "Xiaomi"}
+"model": "SM-M325FV", "brand": "Samsung"}
+"model": "V2058", "brand": "Vivo"}
+"model": "BKK-LX2", "brand": "Huawei/Honor"}
+"model": "M2101K9G", "brand": "Xiaomi"}
+"model": "SM-M127F", "brand": "Samsung"}
+"model": "Redmi Note 6 Pro", "brand": "Xiaomi"}
+"model": "Mi 9 Lite", "brand": "Xiaomi"}
+"model": "22101316UCP", "brand": "Xiaomi"}
+"model": "CPH2579", "brand": "OPPO/Realme"}
+"model": "Redmi 8A", "brand": "Xiaomi"}
+"model": "NE2215", "brand": "Xiaomi"}
+"model": "M2101K7BI", "brand": "Xiaomi"}
+"model": "Mi Note 10", "brand": "Xiaomi"}
+"model": "SM-M115F", "brand": "Samsung"}
+"model": "RMX3195", "brand": "OPPO/Realme"}
+"model": "SM-A236B", "brand": "Samsung"}
+"model": "CPH2581", "brand": "OPPO/Realme"}
+"model": "P13 Blue Max Lite 2022", "brand": "Xiaomi"}
+"model": "Infinix X665E", "brand": "Infinix"}
+"model": "SM-G986B", "brand": "Samsung"}
+ "model": "22101316G", "brand": "Xiaomi"}
+"model": "C21", "brand": "Xiaomi"}
+"model": "Infinix X6812", "brand": "Infinix"}
+"model": "24095PCADG", "brand": "Xiaomi"}
+"model": "M2012K11G", "brand": "Xiaomi"}
+"model": "SM-T555", "brand": "Samsung"}
+ "model": "SM-S901E", "brand": "Samsung"}
+"model": "SM-G996W", "brand": "Samsung"}
+"model": "V2124", "brand": "Xiaomi"}
+"model": "A065", "brand": "Samsung"}
+"model": "Pixel 6a", "brand": "Google"}
+"model": "VOCAL V1", "brand": "Vocal"}
+"model": "SM-A520F", "brand": "Samsung"}
+"model": "VIA_F20", "brand": "VIA"}
+"model": "V2027", "brand": "Vivo"}
+"model": "RMX3830", "brand": "OPPO/Realme"}
+"model": "VIA_X40", "brand": "VIA"}
+"model": "Lenovo K33a48", "brand": "Lenovo"}
+"model": "SM-M156B", "brand": "Samsung"}
+"model": "SM-A145R", "brand": "Samsung"}
+"model": "CPH1903", "brand": "OPPO/Realme"}
+"model": "SM-G925I", "brand": "Samsung"}
+"model": "TB328FU", "brand": "Lenovo"}
+"model": "NCO-LX1", "brand": "Huawei/Honor"}
+"model": "V2130", "brand": "Xiaomi"}
+"model": "SM-M135F", "brand": "Samsung"}
+"model": "SM-M317F", "brand": "Samsung"}
+"model": "SM-A510F", "brand": "Samsung"}
+"model": "SM-X210", "brand": "Samsung"}
+"model": "MI 8", "brand": "Xiaomi"}
+ "model": "TB310FU", "brand": "Lenovo"}
+"model": "22111317PG", "brand": "Xiaomi"}
+"model": "GM 5 Plus", "brand": "OnePlus"}
+"model": "SM-J600F", "brand": "Samsung"}
+ "model": "SM-T733", "brand": "Samsung"}
+"model": "LE2121", "brand": "Xiaomi"}
+"model": "RMX3867", "brand": "OPPO/Realme"}
+"model": "SM-N9000Q", "brand": "Samsung"}
+"model": "M2007J22G", "brand": "Xiaomi"}
+"model": "V2023", "brand": "Xiaomi"}
+"model": "SM-G955F", "brand": "Samsung"}
+"model": "A43", "brand": "Samsung"}
+"model": "Infinix X6739", "brand": "Infinix"}
+"model": "DUB-LX1", "brand": "Huawei/Honor"}
+"model": "Infinix X6531", "brand": "Infinix"}
+"model": "RNE-L22", "brand": "Xiaomi"}
+"model": "22081283G", "brand": "Xiaomi"}
+"model": "P13 Blue Max 128 GB 2022", "brand": "Xiaomi"}
+"model": "SM-A605F", "brand": "Samsung"}
+"model": "P13 Blue MaxL 2022", "brand": "Xiaomi"}
+"model": "MI 8 Lite", "brand": "Xiaomi"}
+"model": "MI 6", "brand": "Xiaomi"}
+"model": "V2110", "brand": "Xiaomi"}
+"model": "SM-S916U", "brand": "Samsung"}
+"model": "M2101K6P", "brand": "Xiaomi"}
+"model": "SM-A146U", "brand": "Samsung"}
+"model": "CPH2173", "brand": "Xiaomi"}
+"model": "TECNO Mobile KI7", "brand": "TECNO"}
+"model": "Redmi 7", "brand": "Xiaomi"}
+"model": "AQM-LX1", "brand": "Huawei/Honor"}
+"model": "M2007J3SI", "brand": "Xiaomi"}
+"model": "Infinix X682C", "brand": "Infinix"}
+"model": "CPH1909", "brand": "OPPO/Realme"}
+"model": "P13 Blue Max Pro Lite 2022", "brand": "Xiaomi"}
+"model": "RMX2027", "brand": "OPPO/Realme"}
+ "model": "Redmi Note 8 Pro", "brand": "Xiaomi"}
+"model": "SM-T220", "brand": "Samsung"}
+"model": "SM-S911U", "brand": "Samsung"}
+"model": "TECNO LI9", "brand": "TECNO"}
+"model": "TECNO AC8", "brand": "TECNO"}
+"model": "23100RN82L", "brand": "Xiaomi"}
+"model": "SM-S918N", "brand": "Samsung"}
+ "model": "M2007J3SY", "brand": "Xiaomi"}
+"model": "Redmi K20 Pro Premium Edition", "brand": "Xiaomi"}
+"model": "P13 Blue Max 128 GB", "brand": "Generic/Unbranded"}
+"model": "CPH2639", "brand": "OPPO/Realme"}
+"model": "RMX3301", "brand": "OPPO/Realme"}
+"model": "CPH2399", "brand": "Xiaomi"}
+"model": "SM-J250F", "brand": "Samsung"}
+ "model": "SM-X210", "brand": "Samsung"}
+"model": "Infinix X669C", "brand": "Infinix"}
+"model": "Infinix X659B", "brand": "Infinix"}
+"model": "RMX3686", "brand": "OPPO/Realme"}
+"model": "CPH2325", "brand": "Xiaomi"}
+"model": "JSN-L21", "brand": "Xiaomi"}
+"model": "SM-A530F", "brand": "Samsung"}
+"model": "SM-J701F", "brand": "Samsung"}
+"model": "22041216G", "brand": "Xiaomi"}
+"model": "A42", "brand": "Samsung"}
+"model": "SM-X115", "brand": "Samsung"}
+"model": "SM-G770F", "brand": "Samsung"}
+"model": "TECNO CK8nB", "brand": "TECNO"}
+"model": "S19 MaxL 128GB", "brand": "Generic/Unbranded"}
+"model": "P13 Blue Max Pro 256 GB", "brand": "Generic/Unbranded"}
+"model": "GM 8", "brand": "OnePlus"}
+"model": "moto g84 5G", "brand": "Motorola"}
+"model": "SM-G988U1", "brand": "Samsung"}
+"model": "TECNO LD7", "brand": "TECNO"}
+"model": "M2012K11AI", "brand": "Xiaomi"}
+"model": "23030RAC7Y", "brand": "Xiaomi"}
+"model": "24090RA29G", "brand": "Xiaomi"}
+"model": "TECNO CE7j", "brand": "TECNO"}
+"model": "SM-S928U1", "brand": "Samsung"}
+"model": "MT2111", "brand": "Xiaomi"}
+"model": "LE2120", "brand": "Xiaomi"}
+"model": "SM-A037F", "brand": "Samsung"}
+"model": "GM1900", "brand": "OnePlus"}
+ "model": "23090RA98G", "brand": "Xiaomi"}
+"model": "ATU-L21", "brand": "Xiaomi"}
+ "model": "S23 Pro Max", "brand": "Xiaomi"}
+ "model": "TB328FU", "brand": "Lenovo"}
+"model": "SNE-LX3", "brand": "Huawei/Honor"}
+"model": "moto g32", "brand": "Motorola"}
+"model": "SM-A805F", "brand": "Samsung"}
+ "model": "SM-T500", "brand": "Samsung"}
+"model": "BVL-N49", "brand": "Huawei/Honor"}
+"model": "TECNO LG8n", "brand": "TECNO"}
+"model": "RMX3840", "brand": "OPPO/Realme"}
+"model": "TECNO KJ5", "brand": "TECNO"}
+ "model": "SM-T860", "brand": "Samsung"}
+"model": "LG-H870", "brand": "LG"}
+"model": "LG-M400", "brand": "LG"}
+"model": "SM-N960U", "brand": "Samsung"}
+ "model": "HEY-W09", "brand": "Huawei/Honor"}
+"model": "22127PC95G", "brand": "Xiaomi"}
+"model": "22127PC95I", "brand": "Xiaomi"}
+"model": "Infinix X6861", "brand": "Infinix"}
+ "model": "SM-M515F", "brand": "Samsung"}
+"model": "21061119AG", "brand": "Xiaomi"}
+"model": "S19 Max 32GB", "brand": "Generic/Unbranded"}
+"model": "TECNO KH6", "brand": "TECNO"}
+"model": "Infinix X698", "brand": "Infinix"}
+ "model": "SM-S908B", "brand": "Samsung"}
+"model": "LYA-L29", "brand": "Huawei/Honor"}
+"model": "M2103K19I", "brand": "Xiaomi"}
+ "model": "SM-A155F", "brand": "Samsung"}
+"model": "Lenovo L79031", "brand": "Lenovo"}
+"model": "CTR-LX1", "brand": "Huawei/Honor"}
+ "model": "SM-A528B", "brand": "Samsung"}
+"model": "CPH2043", "brand": "OPPO/Realme"}
+"model": "BLA-L29", "brand": "Huawei/Honor"}
+"model": "GM1910", "brand": "OnePlus"}
+"model": "2201117SY", "brand": "Xiaomi"}
+ "model": "22101316I", "brand": "Xiaomi"}
+ "model": "SM-T837", "brand": "Samsung"}
+ "model": "SM-S928B", "brand": "Samsung"}
+"model": "23116PN5BC", "brand": "Xiaomi"}
+"model": "SM-S908N", "brand": "Samsung"}
+"model": "SM-S938N", "brand": "Samsung"}
+"model": "22081212C", "brand": "Xiaomi"}
+"model": "Xiaomi 23078PND5G", "brand": "Xiaomi"}
+"model": "21061110AG", "brand": "Xiaomi"}
+"model": "G8341", "brand": "Sony"}
+"model": "SM-A105FN", "brand": "Samsung"}
+ "model": "SM-G780G", "brand": "Samsung"}
+"model": "LLY-NX1", "brand": "Huawei/Honor"}
+ "model": "SM-X710", "brand": "Samsung"}
+"model": "moto e32", "brand": "Motorola"}
+ "model": "V2244", "brand": "Xiaomi"}
+"model": "Z2351N", "brand": "Xiaomi"}
+"model": "24129PN74G", "brand": "Xiaomi"}
+"model": "DRA-L21", "brand": "Xiaomi"}
+"model": "24031PN0DC", "brand": "Xiaomi"}
+"model": "M2010J19CG", "brand": "Xiaomi"}
+"model": "moto g85 5G", "brand": "Motorola"}
+"model": "VIA_E30", "brand": "VIA"}
+"model": "SM-M305F", "brand": "Samsung"}
+ "model": "SM-S926B", "brand": "Samsung"}
+ "model": "22081283G", "brand": "Xiaomi"}
+"model": "EML-L09", "brand": "Huawei/Honor"}
+"model": "JDY-LX1", "brand": "Huawei/Honor"}
+"model": "Infinix X6851", "brand": "Infinix"}
+"model": "22111317G", "brand": "Xiaomi"}
+"model": "SM-A5460", "brand": "Samsung"}
+"model": "GM 9 Pro", "brand": "OnePlus"}
+"model": "LG-M250", "brand": "Xiaomi"}
+"model": "TECNO CE9", "brand": "TECNO"}
+"model": "CPH2179", "brand": "Xiaomi"}
+"model": "TECNO AD10", "brand": "TECNO"}
+"model": "LM-G710", "brand": "LG"}
+"model": "IN2025", "brand": "OnePlus"}

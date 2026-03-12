@@ -1,0 +1,1600 @@
+"model":"SM-G780G","brand":"Samsung"}
+"model":"SM-S721B","brand":"Samsung"}
+"model":"SM-G973F","brand":"Samsung"}
+"model":"SM-S901E","brand":"Samsung"}
+"model":"SM-A346E","brand":"Samsung"}
+"model":"SM-S928B","brand":"Samsung"}
+"model":"SM-A556E","brand":"Samsung"}
+"model":"SM-S926B","brand":"Samsung"}
+"model":"SM-A536E","brand":"Samsung"}
+"model":"SM-N985F","brand":"Samsung"}
+"model":"SM-S918B","brand":"Samsung"}
+"model":"SM-F946B","brand":"Samsung"}
+"model":"SM-G990E","brand":"Samsung"}
+"model":"SM-S916B","brand":"Samsung"}
+"model":"SM-A245F","brand":"Samsung"}
+"model":"SM-A225F","brand":"Samsung"}
+"model":"SM-A528B","brand":"Samsung"}
+"model":"RMX3472","brand":"Realme"}
+"model":"SM-A736B","brand":"Samsung"}
+"model":"CPH2069","brand":"Realme"}
+"model":"SM-M336B","brand":"Samsung"}
+"model":"SM-A336E","brand":"Samsung"}
+"model":"SM-S911B","brand":"Samsung"}
+"model":"SM-A217F","brand":"Samsung"}
+"model":"SM-A920F","brand":"Samsung"}
+"model":"SM-M346B2","brand":"Samsung"}
+"model":"RMX3263","brand":"Realme"}
+"model":"RMX3191","brand":"Realme"}
+"model":"SM-A256E","brand":"Samsung"}
+"model":"CPH2095","brand":"Realme"}
+"model":"SM-J415F","brand":"Samsung"}
+"model":"SM-G975F","brand":"Samsung"}
+"model":"SM-S921B","brand":"Samsung"}
+"model":"SM-F721B","brand":"Samsung"}
+"model":"SM-M515F","brand":"Samsung"}
+"model":"SM-A145F","brand":"Samsung"}
+"model":"SM-S936B","brand":"Samsung"}
+"model":"SM-G965F","brand":"Samsung"}
+"model":"SM-A515F","brand":"Samsung"}
+"model":"SM-A155F","brand":"Samsung"}
+"model":"SM-G988B","brand":"Samsung"}
+"model":"SM-A137F","brand":"Samsung"}
+"model":"RMX3710","brand":"Realme"}
+"model":"SM-A720F","brand":"Samsung"}
+"model":"SM-A546E","brand":"Samsung"}
+"model":"SM-A057F","brand":"Samsung"}
+"model":"SM-G990B","brand":"Samsung"}
+"model":"SM-S711B","brand":"Samsung"}
+"model":"SM-G991B","brand":"Samsung"}
+"model":"SM-A705FN","brand":"Samsung"}
+"model":"RMX3269","brand":"Realme"}
+"model":"SM-A105M","brand":"Samsung"}
+"model":"SM-A356E","brand":"Samsung"}
+"model":"RMX3630","brand":"Realme"}
+"model":"SM-N975F","brand":"Samsung"}
+"model":"SM-S908E","brand":"Samsung"}
+"model":"RMX2040","brand":"Realme"}
+"model":"SM-M315F","brand":"Samsung"}
+"model":"CPH2631","brand":"Realme"}
+"model":"SM-A525F","brand":"Samsung"}
+"model":"RMX3311","brand":"Realme"}
+"model":"SM-A315F","brand":"Samsung"}
+"model":"SM-A047F","brand":"Samsung"}
+"model":"SM-G990B2","brand":"Samsung"}
+"model":"RMX3834","brand":"Realme"}
+"model":"VIAA40","brand":"VIA"}
+"model":"SM-G996B","brand":"Samsung"}
+"model":"SM-A325F","brand":"Samsung"}
+"model":"SM-A165F","brand":"Samsung"}
+"model":"RMX3760","brand":"Realme"}
+"model":"VIAX30","brand":"VIA"}
+"model":"SM-F741B","brand":"Samsung"}
+"model":"SM-G715FN","brand":"Samsung"}
+"model":"VIAF30Plus","brand":"VIA"}
+"model":"SM-J510FN","brand":"Samsung"}
+"model":"SM-A055F","brand":"Samsung"}
+"model":"RMX3636","brand":"Realme"}
+"model":"SM-G610F","brand":"Samsung"}
+"model":"SM-A065F","brand":"Samsung"}
+"model":"SM-A715F","brand":"Samsung"}
+"model":"A063","brand":"Samsung"}
+"model":"CPH1951","brand":"Realme"}
+"model":"SM-G980F","brand":"Samsung"}
+"model":"SM-G780F","brand":"Samsung"}
+"model":"SM-S901B","brand":"Samsung"}
+"model":"SM-A105G","brand":"Samsung"}
+"model":"RMX2030","brand":"Realme"}
+"model":"SM-G935F","brand":"Samsung"}
+"model":"RMX3771","brand":"Realme"}
+"model":"SM-X110","brand":"Samsung"}
+"model":"SM-A710F","brand":"Samsung"}
+"model":"SM-A256B","brand":"Samsung"}
+"model":"SM-A135F","brand":"Samsung"}
+"model":"SM-G960F","brand":"Samsung"}
+"model":"SM-M225FV","brand":"Samsung"}
+"model":"SM-A105F","brand":"Samsung"}
+"model":"SM-F936B","brand":"Samsung"}
+"model":"SM-A127F","brand":"Samsung"}
+"model":"A142","brand":"Samsung"}
+"model":"SM-A356B","brand":"Samsung"}
+"model":"RMX3741","brand":"Realme"}
+"model":"SM-A750F","brand":"Samsung"}
+"model":"SM-M146B","brand":"Samsung"}
+"model":"VIAX30Plus","brand":"VIA"}
+"model":"SM-G611F","brand":"Samsung"}
+"model":"SM-S928W","brand":"Samsung"}
+"model":"SM-A107F","brand":"Samsung"}
+"model":"SM-A326B","brand":"Samsung"}
+"model":"SM-N920C","brand":"Samsung"}
+"model":"RMX3890","brand":"Realme"}
+"model":"SM-A305F","brand":"Samsung"}
+"model":"SM-M236B","brand":"Samsung"}
+"model":"SM-A235F","brand":"Samsung"}
+"model":"SM-A035F","brand":"Samsung"}
+"model":"A22","brand":"Samsung"}
+"model":"SM-G781B","brand":"Samsung"}
+"model":"SM-A310F","brand":"Samsung"}
+"model":"SM-J730F","brand":"Samsung"}
+"model":"CPH2067","brand":"Realme"}
+"model":"SM-G970F","brand":"Samsung"}
+"model":"SM-G998B","brand":"Samsung"}
+"model":"SM-S938B","brand":"Samsung"}
+"model":"SM-G920F","brand":"Samsung"}
+"model":"SM-X510","brand":"Samsung"}
+"model":"RMX3201","brand":"Realme"}
+"model":"SM-J810F","brand":"Samsung"}
+"model":"SM-F731B","brand":"Samsung"}
+"model":"SM-A505F","brand":"Samsung"}
+"model":"SM-A022F","brand":"Samsung"}
+"model":"SM-A715W","brand":"Samsung"}
+"model":"SM-A730F","brand":"Samsung"}
+"model":"SM-A205F","brand":"Samsung"}
+"model":"SM-F711B","brand":"Samsung"}
+"model":"CPH2603","brand":"Realme"}
+"model":"SM-M526BR","brand":"Samsung"}
+"model":"SM-N976B","brand":"Samsung"}
+"model":"SM-F956B","brand":"Samsung"}
+"model":"SM-S911W","brand":"Samsung"}
+"model":"SM-N986B","brand":"Samsung"}
+"model":"VIAS50","brand":"VIA"}
+"model":"SM-M215F","brand":"Samsung"}
+"model":"SM-A045F","brand":"Samsung"}
+"model":"CPH1941","brand":"Realme"}
+"model":"Pixel7","brand":"Google"}
+"model":"SM-N770F","brand":"Samsung"}
+"model":"V2041","brand":"Vivo"}
+"model":"SM-N980F","brand":"Samsung"}
+"model":"RMX3930","brand":"Realme"}
+"model":"SM-A556B","brand":"Samsung"}
+"model":"SM-N960F","brand":"Samsung"}
+"model":"RMX1851","brand":"Realme"}
+"model":"RMX3842","brand":"Realme"}
+"model":"RMX3363","brand":"Realme"}
+"model":"SM-S908B","brand":"Samsung"}
+"model":"SM-A207F","brand":"Samsung"}
+"model":"SM-A125F","brand":"Samsung"}
+"model":"RMX3085","brand":"Realme"}
+"model":"SM-N986N","brand":"Samsung"}
+"model":"SM-S931B","brand":"Samsung"}
+"model":"CPH1893","brand":"Realme"}
+"model":"SM-N970F","brand":"Samsung"}
+"model":"A48","brand":"Samsung"}
+"model":"SM-A156B","brand":"Samsung"}
+"model":"SM-A226B","brand":"Samsung"}
+"model":"CPH2687","brand":"Realme"}
+"model":"SM-A307FN","brand":"Samsung"}
+"model":"CPH2701","brand":"Realme"}
+"model":"RMX3933","brand":"Realme"}
+"model":"A27","brand":"Samsung"}
+"model":"CPH1979","brand":"Realme"}
+"model":"SM-A336B","brand":"Samsung"}
+"model":"SM-S906B","brand":"Samsung"}
+"model":"Pixel8","brand":"Google"}
+"model":"SM-M205F","brand":"Samsung"}
+"model":"SM-A505U1","brand":"Samsung"}
+"model":"SM-J610F","brand":"Samsung"}
+"model":"SM-A015F","brand":"Samsung"}
+"model":"SM-X200","brand":"Samsung"}
+"model":"SM-A546B","brand":"Samsung"}
+"model":"SM-A725F","brand":"Samsung"}
+"model":"SM-M307FN","brand":"Samsung"}
+"model":"Pixel6","brand":"Google"}
+"model":"SM-G981B","brand":"Samsung"}
+"model":"SM-N950F","brand":"Samsung"}
+"model":"SM-F926B","brand":"Samsung"}
+"model":"SM-A145P","brand":"Samsung"}
+"model":"SM-C7000","brand":"Samsung"}
+"model":"V2028","brand":"Vivo"}
+"model":"SM-N976N","brand":"Samsung"}
+"model":"RMX3910","brand":"Realme"}
+"model":"SM-J510FQ","brand":"Samsung"}
+"model":"VIA_L30_0","brand":"VIA"}
+"model":"CPH1931","brand":"Realme"}
+"model":"SM-G925F","brand":"Samsung"}
+"model":"SM-A536B","brand":"Samsung"}
+"model":"SM-G960W","brand":"Samsung"}
+"model":"SM-G985F","brand":"Samsung"}
+"model":"RMX3871","brand":"Realme"}
+"model":"A30","brand":"Samsung"}
+"model":"VIAF30","brand":"VIA"}
+"model":"A55","brand":"Samsung"}
+"model":"SM-T970","brand":"Samsung"}
+"model":"SM-J710FQ","brand":"Samsung"}
+"model":"Pixel7a","brand":"Google"}
+"model":"CPH2009","brand":"Realme"}
+"model":"SM-G965U1","brand":"Samsung"}
+"model":"SM-P610","brand":"Samsung"}
+"model":"A45","brand":"Samsung"}
+"model":"RMX3851","brand":"Realme"}
+"model":"SM-S906E","brand":"Samsung"}
+"model":"SM-A115F","brand":"Samsung"}
+"model":"SM-A025F","brand":"Samsung"}
+"model":"SM-M325FV","brand":"Samsung"}
+"model":"V2058","brand":"Vivo"}
+"model":"SM-M127F","brand":"Samsung"}
+"model":"CPH2579","brand":"Realme"}
+"model":"SM-M115F","brand":"Samsung"}
+"model":"RMX3195","brand":"Realme"}
+"model":"SM-A236B","brand":"Samsung"}
+"model":"CPH2581","brand":"Realme"}
+"model":"SM-G986B","brand":"Samsung"}
+"model":"SM-T555","brand":"Samsung"}
+"model":"SM-G996W","brand":"Samsung"}
+"model":"A065","brand":"Samsung"}
+"model":"Pixel6a","brand":"Google"}
+"model":"VOCALV1","brand":"Vocal"}
+"model":"SM-A520F","brand":"Samsung"}
+"model":"VIA_F20","brand":"VIA"}
+"model":"V2027","brand":"Vivo"}
+"model":"RMX3830","brand":"Realme"}
+"model":"VIA_X40","brand":"VIA"}
+"model":"SM-M156B","brand":"Samsung"}
+"model":"SM-A145R","brand":"Samsung"}
+"model":"CPH1903","brand":"Realme"}
+"model":"SM-G925I","brand":"Samsung"}
+"model":"SM-M135F","brand":"Samsung"}
+"model":"SM-M317F","brand":"Samsung"}
+"model":"SM-A510F","brand":"Samsung"}
+"model":"SM-X210","brand":"Samsung"}
+"model":"SM-J600F","brand":"Samsung"}
+"model":"SM-T733","brand":"Samsung"}
+"model":"RMX3867","brand":"Realme"}
+"model":"SM-N9000Q","brand":"Samsung"}
+"model":"SM-G955F","brand":"Samsung"}
+"model":"A43","brand":"Samsung"}
+"model":"SM-A605F","brand":"Samsung"}
+"model":"SM-S916U","brand":"Samsung"}
+"model":"SM-A146U","brand":"Samsung"}
+"model":"CPH1909","brand":"Realme"}
+"model":"RMX2027","brand":"Realme"}
+"model":"SM-T220","brand":"Samsung"}
+"model":"SM-S911U","brand":"Samsung"}
+"model":"SM-S918N","brand":"Samsung"}
+"model":"CPH2639","brand":"Realme"}
+"model":"RMX3301","brand":"Realme"}
+"model":"SM-J250F","brand":"Samsung"}
+"model":"RMX3686","brand":"Realme"}
+"model":"SM-A530F","brand":"Samsung"}
+"model":"SM-J701F","brand":"Samsung"}
+"model":"A42","brand":"Samsung"}
+"model":"SM-X115","brand":"Samsung"}
+"model":"SM-G770F","brand":"Samsung"}
+"model":"SM-G988U1","brand":"Samsung"}
+"model":"SM-S928U1","brand":"Samsung"}
+"model":"SM-A037F","brand":"Samsung"}
+"model":"SM-A805F","brand":"Samsung"}
+"model":"SM-T500","brand":"Samsung"}
+"model":"RMX3840","brand":"Realme"}
+"model":"SM-T860","brand":"Samsung"}
+"model":"SM-N960U","brand":"Samsung"}
+"model":"CPH2043","brand":"Realme"}
+"model":"SM-T837","brand":"Samsung"}
+"model":"SM-S908N","brand":"Samsung"}
+"model":"SM-S938N","brand":"Samsung"}
+"model":"G8341","brand":"Sony"}
+"model":"SM-A105FN","brand":"Samsung"}
+"model":"SM-X710","brand":"Samsung"}
+"model":"VIA_E30","brand":"VIA"}
+"model":"SM-M305F","brand":"Samsung"}
+"model":"SM-A5460","brand":"Samsung"}
+"model":"M2006C3MNG","brand":"M2006C3MNG"}
+"model":"SM-A415F","brand":"Samsung"}
+"model":"23030RAC7Y","brand":"23030RAC7Y"}
+"model":"23021RAA2Y","brand":"23021RAA2Y"}
+"model":"RMX3151","brand":"Realme"}
+"model":"RMX3231","brand":"Realme"}
+"model":"Infinix X669D","brand":"INFINIX"}
+"model":"SM-A566B","brand":"Samsung"}
+"model":"M1908C3JG","brand":"Xiaomi"}
+"model":"SM-G973W","brand":"Samsung"}
+"model":"M2102J20SG","brand":"M2102J20SG"}
+"model":"2311DRK48G","brand":"2311DRK48G"}
+"model":"NTH-NX9","brand":"NTH"}
+"model":"220333QPG","brand":"220333QPG"}
+"model":"Pixel 7 Pro","brand":"Google"}
+"model":"220733SFG","brand":"220733SFG"}
+"model":"LLY-LX1","brand":"LLY"}
+"model":"M2101K7BL","brand":"M2101K7BL"}
+"model":"2201117SY","brand":"2201117SY"}
+"model":"SM-G988U","brand":"Samsung"}
+"model":"MRD-LX1F","brand":"MRD"}
+"model":"M2101K6G","brand":"M2101K6G"}
+"model":"22101320G","brand":"22101320G"}
+"model":"CPH2015","brand":"Oppo"}
+"model":"CPH1911","brand":"Oppo"}
+"model":"XQ-CT72","brand":"XQ"}
+"model":"2409BRN2CY","brand":"2409BRN2CY"}
+"model":"RMX3081","brand":"Realme"}
+"model":"RMX3709","brand":"Realme"}
+"model":"TrebleDroid with GApps","brand":"TREBLEDROID"}
+"model":"21081111RG","brand":"21081111RG"}
+"model":"TECNO LH8n","brand":"TECNO"}
+"model":"XQ-BC52","brand":"XQ"}
+"model":"SM-S926U","brand":"Samsung"}
+"model":"SM-M145F","brand":"Samsung"}
+"model":"M2102K1G","brand":"M2102K1G"}
+"model":"RMO-NX1","brand":"RMO"}
+"model":"TECNO BG6","brand":"TECNO"}
+"model":"SM-A346B","brand":"Samsung"}
+"model":"TECNO CK7n","brand":"TECNO"}
+"model":"2209116AG","brand":"2209116AG"}
+"model":"RMX3710","brand":"Realme"}
+"model":"SM-S908U","brand":"Samsung"}
+"model":"22011119UY","brand":"22011119UY"}
+"model":"2201117PG","brand":"2201117PG"}
+"model":"22120RN86G","brand":"22120RN86G"}
+"model":"RMX3286","brand":"Realme"}
+"model":"Pixel 8a","brand":"Google"}
+"model":"CPH2603","brand":"Oppo"}
+"model":"CPH1909","brand":"Oppo"}
+"model":"SM-S908U1","brand":"Samsung"}
+"model":"Infinix X6833B","brand":"INFINIX"}
+"model":"V2142","brand":"Vivo"}
+"model":"RMX3868","brand":"Realme"}
+"model":"Infinix X676C","brand":"INFINIX"}
+"model":"YAL-L21","brand":"YAL"}
+"model":"WP35","brand":"WP35"}
+"model":"Infinix X6512","brand":"INFINIX"}
+"model":"2201116SG","brand":"2201116SG"}
+"model":"Redmi Note 9 Pro","brand":"Xiaomi"}
+"model":"TECNO KC6","brand":"TECNO"}
+"model":"RMX2180","brand":"Realme"}
+"model":"V2036","brand":"Vivo"}
+"model":"SM-A305N","brand":"Samsung"}
+"model":"RMX3472","brand":"Realme"}
+"model":"CPH2471","brand":"Oppo"}
+"model":"22041219PG","brand":"22041219PG"}
+"model":"CPH2569","brand":"Oppo"}
+"model":"22071212AG","brand":"22071212AG"}
+"model":"SM-S918U1","brand":"Samsung"}
+"model":"M1906G7G","brand":"Xiaomi"}
+"model":"TECNO KI5k","brand":"TECNO"}
+"model":"CPH2665","brand":"Oppo"}
+"model":"ADY-LX9","brand":"ADY"}
+"model":"RMX2185","brand":"Realme"}
+"model":"CPH2385","brand":"Oppo"}
+"model":"SM-A536U","brand":"Samsung"}
+"model":"V2135","brand":"Vivo"}
+"model":"RMX3690","brand":"Realme"}
+"model":"CPH2689","brand":"Oppo"}
+"model":"M2007J3SG","brand":"M2007J3SG"}
+"model":"CPH2401","brand":"Oppo"}
+"model":"meizu note8","brand":"MEIZU"}
+"model":"SM-A505FN","brand":"Samsung"}
+"model":"RMX3201","brand":"Realme"}
+"model":"RMX3834","brand":"Realme"}
+"model":"WDY-LX1","brand":"WDY"}
+"model":"Redmi Note 7","brand":"Xiaomi"}
+"model":"EVE-LX9N","brand":"EVE"}
+"model":"2306EPN60G","brand":"2306EPN60G"}
+"model":"JDY-LX1","brand":"JDY"}
+"model":"M2010J19SY","brand":"M2010J19SY"}
+"model":"HRY-LX1","brand":"HRY"}
+"model":"YAL-L41","brand":"YAL"}
+"model":"SM-G781V","brand":"Samsung"}
+"model":"SM-A325M","brand":"Samsung"}
+"model":"PHZ110","brand":"PHZ110"}
+"model":"Infinix X695C","brand":"INFINIX"}
+"model":"M2012K11AG","brand":"M2012K11AG"}
+"model":"2201123G","brand":"2201123G"}
+"model":"23021RAAEG","brand":"23021RAAEG"}
+"model":"RMX3195","brand":"Realme"}
+"model":"M2101K7BNY","brand":"M2101K7BNY"}
+"model":"V2310","brand":"Vivo"}
+"model":"CPH1907","brand":"Oppo"}
+"model":"MAR-LX1H","brand":"MAR"}
+"model":"RMX2021","brand":"Realme"}
+"model":"M2003J15SC","brand":"M2003J15SC"}
+"model":"RMX3461","brand":"Realme"}
+"model":"Infinix X6821","brand":"INFINIX"}
+"model":"Pixel 6 Pro","brand":"Google"}
+"model":"TECNO LI6","brand":"TECNO"}
+"model":"SM-A156U","brand":"Samsung"}
+"model":"PCHM30","brand":"PCHM30"}
+"model":"M2101K7AG","brand":"M2101K7AG"}
+"model":"NTN-LX1","brand":"NTN"}
+"model":"RMX3085","brand":"Realme"}
+"model":"RMX3363","brand":"Realme"}
+"model":"A10-11","brand":"A10"}
+"model":"MNA-LX9","brand":"MNA"}
+"model":"MGA-LX9N","brand":"MGA"}
+"model":"V2352A","brand":"Vivo"}
+"model":"CPH2639","brand":"Oppo"}
+"model":"SM-S356V","brand":"Samsung"}
+"model":"V2415","brand":"Vivo"}
+"model":"CPH2667","brand":"Oppo"}
+"model":"CPH2505","brand":"Oppo"}
+"model":"Redmi Note 9S","brand":"Xiaomi"}
+"model":"G3212","brand":"G3212"}
+"model":"ASUS_I005DA","brand":"Asus"}
+"model":"SM-S906U","brand":"Samsung"}
+"model":"24094RAD4I","brand":"24094RAD4I"}
+"model":"220333QNY","brand":"220333QNY"}
+"model":"22126RN91Y","brand":"22126RN91Y"}
+"model":"Pixel 4a (5G)","brand":"Google"}
+"model":"EB2101","brand":"EB2101"}
+"model":"2210132G","brand":"2210132G"}
+"model":"SH60_23230","brand":"SH60"}
+"model":"SM-M135FU","brand":"Samsung"}
+"model":"SM-A326U","brand":"Samsung"}
+"model":"SM-A057G","brand":"Samsung"}
+"model":"2404ARN45A","brand":"2404ARN45A"}
+"model":"2210129SG","brand":"2210129SG"}
+"model":"STK-L21","brand":"STK"}
+"model":"23108RN04Y","brand":"23108RN04Y"}
+"model":"V2132","brand":"Vivo"}
+"model":"CRT-LX1","brand":"CRT"}
+"model":"RMX3830","brand":"Realme"}
+"model":"RMX3506","brand":"Realme"}
+"model":"SM-T295","brand":"Samsung"}
+"model":"RMX3371","brand":"Realme"}
+"model":"ELI-NX9","brand":"ELI"}
+"model":"JSN-L21","brand":"JSN"}
+"model":"SM-M536B","brand":"Samsung"}
+"model":"2109119DG","brand":"2109119DG"}
+"model":"Pixel 8 Pro","brand":"Google"}
+"model":"CRT-NX1","brand":"CRT"}
+"model":"TECNO BF7","brand":"TECNO"}
+"model":"Infinix X668C","brand":"INFINIX"}
+"model":"23090RA98G","brand":"23090RA98G"}
+"model":"Infinix X6716","brand":"INFINIX"}
+"model":"BNE-LX1","brand":"BNE"}
+"model":"SM-G973U","brand":"Samsung"}
+"model":"21091116UG","brand":"21091116UG"}
+"model":"CPH2613","brand":"Oppo"}
+"model":"RMX3842","brand":"Realme"}
+"model":"CPH2269","brand":"Oppo"}
+"model":"Infinix X6853","brand":"INFINIX"}
+"model":"SM-S711W","brand":"Samsung"}
+"model":"M2101K7AI","brand":"M2101K7AI"}
+"model":"M2004J19C","brand":"M2004J19C"}
+"model":"CPH2691","brand":"Oppo"}
+"model":"23122PCD1G","brand":"23122PCD1G"}
+"model":"Infinix X678B","brand":"INFINIX"}
+"model":"2207117BPG","brand":"2207117BPG"}
+"model":"2211133G","brand":"2211133G"}
+"model":"JAT-LX1","brand":"JAT"}
+"model":"TECNO LG7n","brand":"TECNO"}
+"model":"VOCAL V11","brand":"Vivo"}
+"model":"RMX3630","brand":"Realme"}
+"model":"V2152","brand":"Vivo"}
+"model":"24069RA21C","brand":"24069RA21C"}
+"model":"A015","brand":"A015"}
+"model":"RMX1821","brand":"Realme"}
+"model":"SM-N981N","brand":"Samsung"}
+"model":"SM-S928U","brand":"Samsung"}
+"model":"TECNO CH6n","brand":"TECNO"}
+"model":"RMX3636","brand":"Realme"}
+"model":"Mi A1","brand":"Xiaomi"}
+"model":"24069PC21G","brand":"24069PC21G"}
+"model":"2312FPCA6G","brand":"2312FPCA6G"}
+"model":"S61Pro","brand":"S61PRO"}
+"model":"Redmi 8A","brand":"Xiaomi"}
+"model":"TECNO LH6n","brand":"TECNO"}
+"model":"Infinix X675","brand":"INFINIX"}
+"model":"RMX3370","brand":"Realme"}
+"model":"2201117TY","brand":"2201117TY"}
+"model":"21061119DG","brand":"21061119DG"}
+"model":"Pixel 8","brand":"Google"}
+"model":"23053RN02Y","brand":"23053RN02Y"}
+"model":"22120RN86I","brand":"22120RN86I"}
+"model":"TECNO KG5n","brand":"TECNO"}
+"model":"SM-S9310","brand":"Samsung"}
+"model":"24040RN64Y","brand":"24040RN64Y"}
+"model":"SM-G990U3","brand":"Samsung"}
+"model":"J24","brand":"J24"}
+"model":"RKY-LX1","brand":"RKY"}
+"model":"SM-M336BU","brand":"Samsung"}
+"model":"2201116PG","brand":"2201116PG"}
+"model":"SM-S721U","brand":"Samsung"}
+"model":"2312DRA50G","brand":"2312DRA50G"}
+"model":"SM-A146P","brand":"Samsung"}
+"model":"TECNO CLA5","brand":"TECNO"}
+"model":"RMX3269","brand":"Realme"}
+"model":"SM-N986W","brand":"Samsung"}
+"model":"Infinix X672","brand":"INFINIX"}
+"model":"RMX3241","brand":"Realme"}
+"model":"Redmi 8","brand":"Xiaomi"}
+"model":"RMX3851","brand":"Realme"}
+"model":"Infinix X6837","brand":"INFINIX"}
+"model":"RMX3301","brand":"Realme"}
+"model":"21091116AC","brand":"21091116AC"}
+"model":"SM-A102U","brand":"Samsung"}
+"model":"Infinix X665E","brand":"INFINIX"}
+"model":"GM1910","brand":"OnePlus"}
+"model":"SM-X218U","brand":"Samsung"}
+"model":"24030PN60G","brand":"24030PN60G"}
+"model":"22101316UG","brand":"22101316UG"}
+"model":"M2007J20CG","brand":"M2007J20CG"}
+"model":"Infinix X6817","brand":"INFINIX"}
+"model":"POT-LX1","brand":"POT"}
+"model":"22111317PG","brand":"22111317PG"}
+"model":"M50_EEA","brand":"M50"}
+"model":"A063","brand":"A063"}
+"model":"Redmi 6A","brand":"Xiaomi"}
+"model":"TECNO LE7n","brand":"TECNO"}
+"model":"Infinix X6525","brand":"INFINIX"}
+"model":"Mi Note 10 Lite","brand":"Xiaomi"}
+"model":"BQ-5016G","brand":"BQ"}
+"model":"CPH2381","brand":"Oppo"}
+"model":"IN2019","brand":"IN2019"}
+"model":"TECNO KG5m","brand":"TECNO"}
+"model":"KB2005","brand":"OnePlus"}
+"model":"V2301A","brand":"Vivo"}
+"model":"23013PC75G","brand":"23013PC75G"}
+"model":"HRY-LX1T","brand":"HRY"}
+"model":"JNY-LX2","brand":"JNY"}
+"model":"DNN-LX9","brand":"DNN"}
+"model":"M2006C3LG","brand":"M2006C3LG"}
+"model":"A059","brand":"A059"}
+"model":"22081212UG","brand":"22081212UG"}
+"model":"V2247","brand":"Vivo"}
+"model":"21061110AG","brand":"21061110AG"}
+"model":"Galaxy Note 20","brand":"GALAXY"}
+"model":"RMX3474","brand":"Realme"}
+"model":"SM-N976U","brand":"Samsung"}
+"model":"2410FPCC5G","brand":"2410FPCC5G"}
+"model":"GFY-LX1","brand":"GFY"}
+"model":"V2158","brand":"Vivo"}
+"model":"RMX2111","brand":"Realme"}
+"model":"4G SPARK","brand":"4G"}
+"model":"V2228","brand":"Vivo"}
+"model":"22071219CG","brand":"22071219CG"}
+"model":"SM-A505FM","brand":"Samsung"}
+"model":"AUM-L29","brand":"AUM"}
+"model":"CPH2631","brand":"Oppo"}
+"model":"U380AA","brand":"U380AA"}
+"model":"CLT-L29","brand":"CLT"}
+"model":"CPH2473","brand":"Oppo"}
+"model":"Pixel 9 Pro XL","brand":"Google"}
+"model":"JDY-LX2","brand":"JDY"}
+"model":"23106RN0DA","brand":"23106RN0DA"}
+"model":"Pixel 7a","brand":"Google"}
+"model":"AOSP on Manta","brand":"AOSP"}
+"model":"23129RAA4G","brand":"23129RAA4G"}
+"model":"Pixel 4 XL","brand":"Google"}
+"model":"TECNO KI7","brand":"TECNO"}
+"model":"23078PND5G","brand":"23078PND5G"}
+"model":"vivo 1906","brand":"Vivo"}
+"model":"RMX3393","brand":"Realme"}
+"model":"ASUS_AI2302","brand":"Asus"}
+"model":"SM-S908W","brand":"Samsung"}
+"model":"22041216G","brand":"22041216G"}
+"model":"vivo 1920","brand":"Vivo"}
+"model":"NX789J","brand":"NX789J"}
+"model":"LNA-LX9","brand":"LNA"}
+"model":"2404APC5FG","brand":"2404APC5FG"}
+"model":"Infinix X6835B","brand":"INFINIX"}
+"model":"2406APNFAG","brand":"2406APNFAG"}
+"model":"RMX3910","brand":"Realme"}
+"model":"MAX 5","brand":"MAX"}
+"model":"TECNO KJ6","brand":"TECNO"}
+"model":"SM-A035M","brand":"Samsung"}
+"model":"XQ-CC72","brand":"XQ"}
+"model":"G8342","brand":"G8342"}
+"model":"2107113SG","brand":"2107113SG"}
+"model":"Pixel 5","brand":"Google"}
+"model":"M2101K7BI","brand":"M2101K7BI"}
+"model":"2201116TG","brand":"2201116TG"}
+"model":"RMX5051","brand":"Realme"}
+"model":"SM-G781U1","brand":"Samsung"}
+"model":"SM-S921W","brand":"Samsung"}
+"model":"Infinix X6528","brand":"INFINIX"}
+"model":"2203129G","brand":"2203129G"}
+"model":"RMX2040","brand":"Realme"}
+"model":"TECNO KJ5n","brand":"TECNO"}
+"model":"Galaxy Note 20 Ultra","brand":"GALAXY"}
+"model":"Pixel 5a","brand":"Google"}
+"model":"SM-A236U","brand":"Samsung"}
+"model":"IN2011","brand":"IN2011"}
+"model":"M1908C3XG ","brand":"Xiaomi"}
+"model":"T608G","brand":"T608G"}
+"model":"SM-F721U","brand":"Samsung"}
+"model":"M2103K19Y","brand":"M2103K19Y"}
+"model":"TECNO BG7n","brand":"TECNO"}
+"model":"CPH1937","brand":"Oppo"}
+"model":"Infinix X6731B","brand":"INFINIX"}
+"model":"LLD-L31","brand":"LLD"}
+"model":"MAR-LX1A","brand":"MAR"}
+"model":"DE2118","brand":"DE2118"}
+"model":"STK-LX1","brand":"STK"}
+"model":"RMX3933","brand":"Realme"}
+"model":"CPH2585","brand":"Oppo"}
+"model":"RMX3941","brand":"Realme"}
+"model":"Infinix X676B","brand":"INFINIX"}
+"model":"2201117TG","brand":"2201117TG"}
+"model":"TANK MINI 1","brand":"TANK"}
+"model":"23124RA7EO","brand":"23124RA7EO"}
+"model":"Pixel 3a XL","brand":"Google"}
+"model":"SM-S901U","brand":"Samsung"}
+"model":"SM-S918W","brand":"Samsung"}
+"model":"JNY-LX1","brand":"JNY"}
+"model":"RMX2170","brand":"Realme"}
+"model":"SM-A346M","brand":"Samsung"}
+"model":"SM-A127F","brand":"Samsung"}
+"model":"SM-A136W","brand":"Samsung"}
+"model":"STK-LX3","brand":"STK"}
+"model":"M2103K19PY","brand":"M2103K19PY"}
+"model":"V2043","brand":"Vivo"}
+"model":"V2207","brand":"Vivo"}
+"model":"23129RN51X","brand":"23129RN51X"}
+"model":"RMX3581","brand":"Realme"}
+"model":"220233L2G","brand":"220233L2G"}
+"model":"DUA-LX9","brand":"DUA"}
+"model":"SM-S931U","brand":"Samsung"}
+"model":"RMX3997","brand":"Realme"}
+"model":"DRA-LX9","brand":"DRA"}
+"model":"Infinix X697","brand":"INFINIX"}
+"model":"SM-A305FN","brand":"Samsung"}
+"model":"TECNO LH7n","brand":"TECNO"}
+"model":"STF-L09","brand":"STF"}
+"model":"SM-A205FN","brand":"Samsung"}
+"model":"TECNO LF7n","brand":"TECNO"}
+"model":"CPH2159","brand":"Oppo"}
+"model":"SM-A025G","brand":"Samsung"}
+"model":"JMM-L22","brand":"JMM"}
+"model":"RMX1931","brand":"Realme"}
+"model":"CPH2095","brand":"Oppo"}
+"model":"SM-J260F","brand":"Samsung"}
+"model":"T810S","brand":"T810S"}
+"model":"RMX2161","brand":"Realme"}
+"model":"FNE-NX9","brand":"FNE"}
+"model":"RMX3261","brand":"Realme"}
+"model":"SM-S918U","brand":"Samsung"}
+"model":"CPH2637","brand":"Oppo"}
+"model":"TECNO LG6n","brand":"TECNO"}
+"model":"VOG-L29","brand":"Vivo"}
+"model":"CPH2599","brand":"Oppo"}
+"model":"CPH2069","brand":"Oppo"}
+"model":"ELE-L29","brand":"ELE"}
+"model":"SM-A215U","brand":"Samsung"}
+"model":"CPH2447","brand":"Oppo"}
+"model":"SM-A605FN","brand":"Samsung"}
+"model":"NX729J","brand":"NX729J"}
+"model":"KSA-LX9","brand":"KSA"}
+"model":"TECNO CI8n","brand":"TECNO"}
+"model":"Redmi 5 Plus","brand":"Xiaomi"}
+"model":"V2205","brand":"Vivo"}
+"model":"COL-L29","brand":"COL"}
+"model":"Mi MIX 2","brand":"Xiaomi"}
+"model":"DN2103","brand":"DN2103"}
+"model":"Mi Note 10 Pro","brand":"Xiaomi"}
+"model":"Redmi 4 Prime","brand":"Xiaomi"}
+"model":"SM-G950U","brand":"Samsung"}
+"model":"TECNO KC2","brand":"TECNO"}
+"model":"Infinix X6831","brand":"INFINIX"}
+"model":"CPH2579","brand":"Oppo"}
+"model":"SM-A526B","brand":"Samsung"}
+"model":"SM-G991U1","brand":"Samsung"}
+"model":"Redmi 5A","brand":"Xiaomi"}
+"model":"Redmi Note 3","brand":"Xiaomi"}
+"model":"BMH-AN10","brand":"BMH"}
+"model":"SM-S938U1","brand":"Samsung"}
+"model":"M2007J20CI","brand":"M2007J20CI"}
+"model":"RMX3853","brand":"Realme"}
+"model":"CPH2525","brand":"Oppo"}
+"model":"Mi A2","brand":"Xiaomi"}
+"model":"RMX3771","brand":"Realme"}
+"model":"SM-J400F","brand":"Samsung"}
+"model":"ALI-NX1","brand":"ALI"}
+"model":"CPH2145","brand":"Oppo"}
+"model":"SM-J610FN","brand":"Samsung"}
+"model":"V2427","brand":"Vivo"}
+"model":"M2010J19CG","brand":"M2010J19CG"}
+"model":"2312DRA50I","brand":"2312DRA50I"}
+"model":"SM-G960U","brand":"Samsung"}
+"model":"Redmi 7A","brand":"Xiaomi"}
+"model":"TECNO KI5q","brand":"TECNO"}
+"model":"TECNO LC7","brand":"TECNO"}
+"model":"M2012K10C","brand":"M2012K10C"}
+"model":"NE2213","brand":"NE2213"}
+"model":"2312BPC51X","brand":"2312BPC51X"}
+"model":"RMX3471","brand":"Realme"}
+"model":"RMP2105","brand":"RMP2105"}
+"model":"E6910","brand":"E6910"}
+"model":"23076RN4BI","brand":"23076RN4BI"}
+"model":"Mi 9T","brand":"Xiaomi"}
+"model":"SM-A135U1","brand":"Samsung"}
+"model":"MEIZU 18 Pro","brand":"MEIZU"}
+"model":"Pixel 3 XL","brand":"Google"}
+"model":"CPH2205","brand":"Oppo"}
+"model":"M2101K9G","brand":"M2101K9G"}
+"model":"Pixel 4a","brand":"Google"}
+"model":"TECNO KJ7","brand":"TECNO"}
+"model":"SM-M356B","brand":"Samsung"}
+"model":"Luck L130","brand":"LUCK"}
+"model":"M1908C3JGG","brand":"M1908C3JGG"}
+"model":"RMX3624","brand":"Realme"}
+"model":"SM-S9080","brand":"Samsung"}
+"model":"SM-T377V","brand":"Samsung"}
+"model":"M2006C3MG","brand":"M2006C3MG"}
+"model":"LG-H930","brand":"LG"}
+"model":"23013RK75C","brand":"23013RK75C"}
+"model":"TFY-LX1","brand":"TFY"}
+"model":"LM-Q610.FGN","brand":"LG"}
+"model":"2305EPCC4G","brand":"2305EPCC4G"}
+"model":"SM-S921U","brand":"Samsung"}
+"model":"ART-L29N","brand":"ART"}
+"model":"SM-A166U","brand":"Samsung"}
+"model":"RMX3760","brand":"Realme"}
+"model":"V2437","brand":"Vivo"}
+"model":"SM-A326U1","brand":"Samsung"}
+"model":"SM-G950F","brand":"Samsung"}
+"model":"Infinix X6882","brand":"INFINIX"}
+"model":"SM-G9910","brand":"Samsung"}
+"model":"SM-T595","brand":"Samsung"}
+"model":"RMX3890","brand":"Realme"}
+"model":"vivo 1820","brand":"Vivo"}
+"model":"TECNO LD7","brand":"TECNO"}
+"model":"SM-F731U","brand":"Samsung"}
+"model":"TMAF035G","brand":"TMAF035G"}
+"model":"SM-A136U","brand":"Samsung"}
+"model":"220333QAG","brand":"220333QAG"}
+"model":"SM-G991U","brand":"Samsung"}
+"model":"2412DPC0AG","brand":"2412DPC0AG"}
+"model":"RMX3501","brand":"Realme"}
+"model":"Pixel 9","brand":"Google"}
+"model":"SM-N986U1","brand":"Samsung"}
+"model":"24116PCC1I","brand":"24116PCC1I"}
+"model":"SM-A516U","brand":"Samsung"}
+"model":"TECNO CL8","brand":"TECNO"}
+"model":"SM-G986U","brand":"Samsung"}
+"model":"LRA-LX1","brand":"LRA"}
+"model":"TECNO CH6i","brand":"TECNO"}
+"model":"TB310FU","brand":"TB310FU"}
+"model":"vivo 2018","brand":"Vivo"}
+"model":"Xperia 1 II","brand":"XPERIA"}
+"model":"Sparx Neo 5 Plus","brand":"SPARX"}
+"model":"CPH2251","brand":"Oppo"}
+"model":"Mi Note 10","brand":"Xiaomi"}
+"model":"AIN065","brand":"AIN065"}
+"model":"SM-A256U","brand":"Samsung"}
+"model":"V2222","brand":"Vivo"}
+"model":"SM-J330FN","brand":"Samsung"}
+"model":"SHARK 8","brand":"SHARK"}
+"model":"Infinix X663D","brand":"INFINIX"}
+"model":"SM-G998U","brand":"Samsung"}
+"model":"GM1900","brand":"OnePlus"}
+"model":"I2301","brand":"I2301"}
+"model":"PGT-N19","brand":"PGT"}
+"model":"Pixel 6","brand":"Google"}
+"model":"Redmi 4A","brand":"Xiaomi"}
+"model":"M2010J19SG","brand":"M2010J19SG"}
+"model":"SM-N960N","brand":"Samsung"}
+"model":"SM-M526B","brand":"Samsung"}
+"model":"CMA-LX1","brand":"CMA"}
+"model":"2304FPN6DG","brand":"2304FPN6DG"}
+"model":"V2405A","brand":"Vivo"}
+"model":"Astro 8R","brand":"ASTRO"}
+"model":"23028RNCAG","brand":"23028RNCAG"}
+"model":"Infinix X6823C","brand":"INFINIX"}
+"model":"MOA-LX9N","brand":"MOA"}
+"model":"SM-G996U","brand":"Samsung"}
+"model":"V2218","brand":"Vivo"}
+"model":"23127PN0CC","brand":"23127PN0CC"}
+"model":"SM-A546U","brand":"Samsung"}
+"model":"RMX3661","brand":"Realme"}
+"model":"Xperia 5 II","brand":"XPERIA"}
+"model":"23117RA68G","brand":"23117RA68G"}
+"model":"21091116UI","brand":"21091116UI"}
+"model":"SM-N975U1","brand":"Samsung"}
+"model":"SM-A536U1","brand":"Samsung"}
+"model":"SM-G970U","brand":"Samsung"}
+"model":"SM-G975U","brand":"Samsung"}
+"model":"vivo 1901","brand":"Vivo"}
+"model":"RMX3930","brand":"Realme"}
+"model":"PPA-LX1","brand":"PPA"}
+"model":"TECNO BD4","brand":"TECNO"}
+"model":"Infinix X6525D","brand":"INFINIX"}
+"model":"SM-G996N","brand":"Samsung"}
+"model":"Infinix X6812B","brand":"INFINIX"}
+"model":"SM-A356W","brand":"Samsung"}
+"model":"V2130","brand":"Vivo"}
+"model":"TMRV075G","brand":"TMRV075G"}
+"model":"MGA-LX3","brand":"MGA"}
+"model":"Infinix X6850","brand":"INFINIX"}
+"model":"Pixel 7","brand":"Google"}
+"model":"XQ-BT52","brand":"XQ"}
+"model":"ZB633KL","brand":"ZB633KL"}
+"model":"Infinix X6528B","brand":"INFINIX"}
+"model":"V2201","brand":"Vivo"}
+"model":"CPH2197","brand":"Oppo"}
+"model":"TECNO KL5","brand":"TECNO"}
+"model":"M2101K7BG","brand":"M2101K7BG"}
+"model":"21091116AG","brand":"21091116AG"}
+"model":"SM-S536DL","brand":"Samsung"}
+"model":"T10M","brand":"T10M"}
+"model":"21091116AI","brand":"21091116AI"}
+"model":"DUA-L22","brand":"DUA"}
+"model":"TECNO KL6","brand":"TECNO"}
+"model":"AMN-LX9","brand":"AMN"}
+"model":"SM-N986U","brand":"Samsung"}
+"model":"Infinix X6838","brand":"INFINIX"}
+"model":"SM-M346B","brand":"Samsung"}
+"model":"V2061","brand":"Vivo"}
+"model":"SM-S546VL","brand":"Samsung"}
+"model":"RMX3867","brand":"Realme"}
+"model":"WP33 Pro","brand":"WP33"}
+"model":"SM-A356U","brand":"Samsung"}
+"model":"H9436","brand":"H9436"}
+"model":"SM-A236E","brand":"Samsung"}
+"model":"NE2215","brand":"NE2215"}
+"model":"SM-T510","brand":"Samsung"}
+"model":"CPH2249","brand":"Oppo"}
+"model":"LM-V600","brand":"LG"}
+"model":"Infinix X6511","brand":"INFINIX"}
+"model":"SM-S236DL","brand":"Samsung"}
+"model":"SM-A256U1","brand":"Samsung"}
+"model":"RMX3263","brand":"Realme"}
+"model":"SM-P613","brand":"Samsung"}
+"model":"FRD-L09","brand":"FRD"}
+"model":"Infinix X6836","brand":"INFINIX"}
+"model":"I2219","brand":"I2219"}
+"model":"RMX3741","brand":"Realme"}
+"model":"FOA-LX9","brand":"FOA"}
+"model":"ELP-NX9","brand":"ELP"}
+"model":"AKA-L29","brand":"AKA"}
+"model":"RMX2063","brand":"Realme"}
+"model":"TECNO LG8n","brand":"TECNO"}
+"model":"V2303","brand":"Vivo"}
+"model":"V2416","brand":"Vivo"}
+"model":"2201122G","brand":"2201122G"}
+"model":"SM-S136DL","brand":"Samsung"}
+"model":"SM-G781U","brand":"Samsung"}
+"model":"IV2201","brand":"IV2201"}
+"model":"TM-5083","brand":"TM"}
+"model":"RMX1851","brand":"Realme"}
+"model":"Pixel 6a","brand":"Google"}
+"model":"RMX3430","brand":"Realme"}
+"model":"RMX3511","brand":"Realme"}
+"model":"CPH2459","brand":"Oppo"}
+"model":"M2101K6P","brand":"M2101K6P"}
+"model":"Nexus 5","brand":"Google"}
+"model":"V2332","brand":"Vivo"}
+"model":"LXX511","brand":"LXX511"}
+"model":"SM-S721W","brand":"Samsung"}
+"model":"22101316G","brand":"22101316G"}
+"model":"SM-A236U1","brand":"Samsung"}
+"model":"V2307","brand":"Vivo"}
+"model":"I2214","brand":"I2214"}
+"model":"REA-NX9","brand":"REA"}
+"model":"CPH1951","brand":"Oppo"}
+"model":"SM-A156U1","brand":"Samsung"}
+"model":"M2007J3SY","brand":"M2007J3SY"}
+"model":"SM-A066B","brand":"Samsung"}
+"model":"SM-A022G","brand":"Samsung"}
+"model":"2209129SC","brand":"2209129SC"}
+"model":"CPH2021","brand":"Oppo"}
+"model":"V2111","brand":"Vivo"}
+"model":"BRP-NX1","brand":"BRP"}
+"model":"RMX3381","brand":"Realme"}
+"model":"Mi 10 Pro","brand":"Xiaomi"}
+"model":"SM-S911U1","brand":"Samsung"}
+"model":"TECNO KF6m","brand":"TECNO"}
+"model":"SM-G981U","brand":"Samsung"}
+"model":"ONEPLUS A6000","brand":"OnePlus"}
+"model":"XQ-BC72","brand":"XQ"}
+"model":"22111317I","brand":"22111317I"}
+"model":"V2202","brand":"Vivo"}
+"model":"21121210G","brand":"21121210G"}
+"model":"SM-M105M","brand":"Samsung"}
+"model":"Infinix X669","brand":"INFINIX"}
+"model":"Lenovo TB125FU","brand":"Lenovo"}
+"model":"RMX3521","brand":"Realme"}
+"model":"MT10","brand":"MT10"}
+"model":"ONEPLUS A6013","brand":"OnePlus"}
+"model":"RMX3242","brand":"Realme"}
+"model":"GM1903","brand":"OnePlus"}
+"model":"SM-F731W","brand":"Samsung"}
+"model":"Xenium S266","brand":"XENIUM"}
+"model":"Infinix X6710","brand":"INFINIX"}
+"model":"BRC-NX1","brand":"BRC"}
+"model":"SM-G990W2","brand":"Samsung"}
+"model":"CPH2119","brand":"Oppo"}
+"model":"Air1 Pro","brand":"AIR1"}
+"model":"CPH2465","brand":"Oppo"}
+"model":"V2403A","brand":"Vivo"}
+"model":"A100","brand":"A100"}
+"model":"Infinix X6811","brand":"INFINIX"}
+"model":"Pixel 9 Pro Fold","brand":"Google"}
+"model":"SM-A013F","brand":"Samsung"}
+"model":"SOG05","brand":"SOG05"}
+"model":"SM-T720","brand":"Samsung"}
+"model":"Infinix X689F","brand":"INFINIX"}
+"model":"SHARK KSR-H0","brand":"SHARK"}
+"model":"V2251","brand":"Vivo"}
+"model":"V2225","brand":"Vivo"}
+"model":"I2407","brand":"I2407"}
+"model":"SM-T830","brand":"Samsung"}
+"model":"CPH2239","brand":"Oppo"}
+"model":"CPH2573","brand":"Oppo"}
+"model":"21121119SG","brand":"21121119SG"}
+"model":"LM-G900","brand":"LG"}
+"model":"BV7100","brand":"BV7100"}
+"model":"TECNO CK8n","brand":"TECNO"}
+"model":"Lenovo PB2-650M","brand":"Lenovo"}
+"model":"AUM-L41","brand":"AUM"}
+"model":"MI 8 Lite","brand":"Xiaomi"}
+"model":"Infinix X6532C","brand":"INFINIX"}
+"model":"M2011K2G","brand":"M2011K2G"}
+"model":"Mi 9 Lite","brand":"Xiaomi"}
+"model":"SM-T577U","brand":"Samsung"}
+"model":"RMX3388","brand":"Realme"}
+"model":"SM-G9730","brand":"Samsung"}
+"model":"TECNO AD10","brand":"TECNO"}
+"model":"RMX3686","brand":"Realme"}
+"model":"Z2450","brand":"Z2450"}
+"model":"24117RN76O","brand":"24117RN76O"}
+"model":"21051182G","brand":"21051182G"}
+"model":"ZC520KL","brand":"ZC520KL"}
+"model":"I2127","brand":"I2127"}
+"model":"TECNO KI5m","brand":"TECNO"}
+"model":"AC2001","brand":"AC2001"}
+"model":"BE2025","brand":"BE2025"}
+"model":"5049S","brand":"5049S"}
+"model":"SM-G991W","brand":"Samsung"}
+"model":"Mi 9T Pro","brand":"Xiaomi"}
+"model":"PHN110","brand":"PHN110"}
+"model":"TECNO KL4","brand":"TECNO"}
+"model":"SM-T813","brand":"Samsung"}
+"model":"CPH2583","brand":"Oppo"}
+"model":"SM-G990U","brand":"Samsung"}
+"model":"DUB-LX1","brand":"DUB"}
+"model":"SM-A356U1","brand":"Samsung"}
+"model":"2311DRK48I","brand":"2311DRK48I"}
+"model":"SM-E546B","brand":"Samsung"}
+"model":"SM-S931W","brand":"Samsung"}
+"model":"CPH2649","brand":"Oppo"}
+"model":"22101316UP","brand":"22101316UP"}
+"model":"Tab 11","brand":"TAB"}
+"model":"SM-A166U1","brand":"Samsung"}
+"model":"SM-G990U2","brand":"Samsung"}
+"model":"Lenovo L38041","brand":"Lenovo"}
+"model":"C25","brand":"C25"}
+"model":"SM-A705MN","brand":"Samsung"}
+"model":"SM-S9160","brand":"Samsung"}
+"model":"BVL-N49","brand":"BVL"}
+"model":"WP19 Pro","brand":"WP19"}
+"model":"FIG-LX1","brand":"FIG"}
+"model":"RMX2156","brand":"Realme"}
+"model":"B1","brand":"B1"}
+"model":"LE2121","brand":"OnePlus"}
+"model":"RMX1925","brand":"Realme"}
+"model":"M2103K19G","brand":"M2103K19G"}
+"model":"vivo 1819","brand":"Vivo"}
+"model":"220333QBI","brand":"220333QBI"}
+"model":"TECNO CI6n","brand":"TECNO"}
+"model":"2107113SI","brand":"2107113SI"}
+"model":"LLY-NX1","brand":"LLY"}
+"model":"RMX2202","brand":"Realme"}
+"model":"SM-S146VL","brand":"Samsung"}
+"model":"SM-F721U1","brand":"Samsung"}
+"model":"V2346","brand":"Vivo"}
+"model":"SM-E156B","brand":"Samsung"}
+"model":"HD1901","brand":"OnePlus"}
+"model":"SM-F936U","brand":"Samsung"}
+"model":"22021211RG","brand":"22021211RG"}
+"model":"CPH2477","brand":"Oppo"}
+"model":"SM-S938W","brand":"Samsung"}
+"model":"21061119AG","brand":"21061119AG"}
+"model":"SM-A236V","brand":"Samsung"}
+"model":"SM-S938U","brand":"Samsung"}
+"model":"NE2211","brand":"NE2211"}
+"model":"Galaxy S20 Ultra","brand":"GALAXY"}
+"model":"SM-A166P","brand":"Samsung"}
+"model":"2310FPCA4G","brand":"2310FPCA4G"}
+"model":"ABR-LX1","brand":"ABR"}
+"model":"K","brand":"K"}
+"model":"SM-A320F","brand":"Samsung"}
+"model":"SM-A307GN","brand":"Samsung"}
+"model":"RMX3561","brand":"Realme"}
+"model":"CPH2645","brand":"Oppo"}
+"model":"SM-G990W","brand":"Samsung"}
+"model":"SM-S256VL","brand":"Samsung"}
+"model":"NAM-LX9","brand":"NAM"}
+"model":"T609M","brand":"T609M"}
+"model":"24116RACCG","brand":"24116RACCG"}
+"model":"RMX3191","brand":"Realme"}
+"model":"RMX3491","brand":"Realme"}
+"model":"6165H","brand":"6165H"}
+"model":"BRP-NX3","brand":"BRP"}
+"model":"DRA-LX5","brand":"DRA"}
+"model":"IN2015","brand":"IN2015"}
+"model":"LM-X420","brand":"LG"}
+"model":"RMX3171","brand":"Realme"}
+"model":"ANY-LX1","brand":"ANY"}
+"model":"CPH2669","brand":"Oppo"}
+"model":"CPH2481","brand":"Oppo"}
+"model":"Infinix X6826B","brand":"INFINIX"}
+"model":"TANK 01","brand":"TANK"}
+"model":"M2103K19PG","brand":"M2103K19PG"}
+"model":"I2220","brand":"I2220"}
+"model":"SM-A205G","brand":"Samsung"}
+"model":"SM-A426U1","brand":"Samsung"}
+"model":"SM-E236B","brand":"Samsung"}
+"model":"SM-A515U","brand":"Samsung"}
+"model":"TECNO CL6","brand":"TECNO"}
+"model":"LM-Q710(FGN)","brand":"LG"}
+"model":"V2250","brand":"Vivo"}
+"model":"CPH2457","brand":"Oppo"}
+"model":"KYOCERA-E6920","brand":"KYOCERA"}
+"model":"CPH2527","brand":"Oppo"}
+"model":"VNE-LX1","brand":"Vivo"}
+"model":"JLN-LX1","brand":"JLN"}
+"model":"SM-F956U1","brand":"Samsung"}
+"model":"CPH2625","brand":"Oppo"}
+"model":"PCT-L29","brand":"PCT"}
+"model":"SM-A526U","brand":"Samsung"}
+"model":"Infinix X6517","brand":"INFINIX"}
+"model":"JKM-LX3","brand":"JKM"}
+"model":"AQM-LX1","brand":"AQM"}
+"model":"24053PY09I","brand":"24053PY09I"}
+"model":"CPH2219","brand":"Oppo"}
+"model":"CPH2467","brand":"Oppo"}
+"model":"SM-S135DL","brand":"Samsung"}
+"model":"RMX1941","brand":"Realme"}
+"model":"V2333","brand":"Vivo"}
+"model":"SM-A155M","brand":"Samsung"}
+"model":"VOG-L04","brand":"Vivo"}
+"model":"Pixel 3a","brand":"Google"}
+"model":"V2023","brand":"Vivo"}
+"model":"23053RN02A","brand":"23053RN02A"}
+"model":"SHARK KTUS-H0","brand":"SHARK"}
+"model":"Tab 90 WiFi","brand":"TAB"}
+"model":"V2127","brand":"Vivo"}
+"model":"TECNO CK6n","brand":"TECNO"}
+"model":"SM-G965U","brand":"Samsung"}
+"model":"CPH2061","brand":"Oppo"}
+"model":"RMX1825","brand":"Realme"}
+"model":"22081283G","brand":"22081283G"}
+"model":"Power Armor14 Pro","brand":"POWER"}
+"model":"G3311","brand":"G3311"}
+"model":"LE2101","brand":"OnePlus"}
+"model":"SM-T290","brand":"Samsung"}
+"model":"MI 9","brand":"Xiaomi"}
+"model":"RMX3627","brand":"Realme"}
+"model":"RMX3840","brand":"Realme"}
+"model":"SM-S9260","brand":"Samsung"}
+"model":"SM-A032F","brand":"Samsung"}
+"model":"SM-A146U1","brand":"Samsung"}
+"model":"NCO-LX1","brand":"NCO"}
+"model":"Infinix X6827","brand":"INFINIX"}
+"model":"Redmi Note 5A","brand":"Xiaomi"}
+"model":"MT2111","brand":"MT2111"}
+"model":"ANE-LX1","brand":"ANE"}
+"model":"CPH2185","brand":"Oppo"}
+"model":"Redmi K20 Pro","brand":"Xiaomi"}
+"model":"SM-S901W","brand":"Samsung"}
+"model":"MI 5","brand":"Xiaomi"}
+"model":"SM-S9010","brand":"Samsung"}
+"model":"21091116C","brand":"21091116C"}
+"model":"SM-P620","brand":"Samsung"}
+"model":"Galaxy S10+","brand":"GALAXY"}
+"model":"SM-F926U","brand":"Samsung"}
+"model":"Redmi 4","brand":"Xiaomi"}
+"model":"SM-S9060","brand":"Samsung"}
+"model":"Infinix X688B","brand":"INFINIX"}
+"model":"I2403","brand":"I2403"}
+"model":"CPH1881","brand":"Oppo"}
+"model":"SM-A166B","brand":"Samsung"}
+"model":"STG-LX1","brand":"STG"}
+"model":"MED-LX9N","brand":"MED"}
+"model":"Pixel 9 Pro","brand":"Google"}
+"model":"24094RAD4G","brand":"24094RAD4G"}
+"model":"2201117PI","brand":"2201117PI"}
+"model":"SN339D","brand":"SN339D"}
+"model":"i16 Pro","brand":"I16"}
+"model":"Lenovo TB-J616X","brand":"Lenovo"}
+"model":"V2422","brand":"Vivo"}
+"model":"TECNO KH7n","brand":"TECNO"}
+"model":"Infinix X695","brand":"INFINIX"}
+"model":"Infinix X6515","brand":"INFINIX"}
+"model":"SM-F946U","brand":"Samsung"}
+"model":"SM-S921U1","brand":"Samsung"}
+"model":"RMX2001","brand":"Realme"}
+"model":"CPH2399","brand":"Oppo"}
+"model":"TECNO KF6n","brand":"TECNO"}
+"model":"KB2003","brand":"OnePlus"}
+"model":"BKK-L21","brand":"BKK"}
+"model":"23116PN5BC","brand":"23116PN5BC"}
+"model":"T671F","brand":"T671F"}
+"model":"CPH1723","brand":"Oppo"}
+"model":"LE2115","brand":"OnePlus"}
+"model":"RMX2193","brand":"Realme"}
+"model":"23053RN02I","brand":"23053RN02I"}
+"model":"ANG-LX1","brand":"ANG"}
+"model":"SHT-AL09","brand":"SHT"}
+"model":"Joy 4","brand":"JOY"}
+"model":"SM-F711U","brand":"Samsung"}
+"model":"SM-J330F","brand":"Samsung"}
+"model":"SM-S9180","brand":"Samsung"}
+"model":"CPH2695","brand":"Oppo"}
+"model":"Lenovo TB-X505X","brand":"Lenovo"}
+"model":"Redmi 7","brand":"Xiaomi"}
+"model":"SM-G996U1","brand":"Samsung"}
+"model":"RMX2103","brand":"Realme"}
+"model":"23124RN87I","brand":"23124RN87I"}
+"model":"16th","brand":"16TH"}
+"model":"SM-N981U","brand":"Samsung"}
+"model":"SM-M558B","brand":"Samsung"}
+"model":"CPH2487","brand":"Oppo"}
+"model":"CPH2565","brand":"Oppo"}
+"model":"TECNO KL7","brand":"TECNO"}
+"model":"Infinix X657B","brand":"INFINIX"}
+"model":"BLK-LX9","brand":"BLK"}
+"model":"POCO M2 Pro","brand":"Xiaomi"}
+"model":"Infinix X6525B","brand":"INFINIX"}
+"model":"POCOPHONE F1","brand":"Xiaomi"}
+"model":"SM-S711U","brand":"Samsung"}
+"model":"Redmi Note 9 Pro Max","brand":"Xiaomi"}
+"model":"PAR-LX1","brand":"PAR"}
+"model":"23127PN0CG","brand":"23127PN0CG"}
+"model":"RMX3999","brand":"Realme"}
+"model":"IN2023","brand":"IN2023"}
+"model":"HEY-W09","brand":"HEY"}
+"model":"Mi MIX 2S","brand":"Xiaomi"}
+"model":"CTR-L81","brand":"CTR"}
+"model":"22031116AI","brand":"22031116AI"}
+"model":"CP3667AT","brand":"CP3667AT"}
+"model":"XQ-DQ72","brand":"XQ"}
+"model":"Infinix X6516","brand":"INFINIX"}
+"model":"SM-A315G","brand":"Samsung"}
+"model":"SM-A705W","brand":"Samsung"}
+"model":"VER-N49","brand":"Vivo"}
+"model":"Galaxy S10","brand":"GALAXY"}
+"model":"GM1901","brand":"OnePlus"}
+"model":"SM-S134DL","brand":"Samsung"}
+"model":"SM-S916U1","brand":"Samsung"}
+"model":"SM-S906U1","brand":"Samsung"}
+"model":"23043RP34G","brand":"23043RP34G"}
+"model":"V2038","brand":"Vivo"}
+"model":"SM-A536V","brand":"Samsung"}
+"model":"SM-A546U1","brand":"Samsung"}
+"model":"SM-A426U","brand":"Samsung"}
+"model":"2303CRA44A","brand":"2303CRA44A"}
+"model":"IN2025","brand":"IN2025"}
+"model":"24129PN74G","brand":"24129PN74G"}
+"model":"SM-A145M","brand":"Samsung"}
+"model":"RMX3871","brand":"Realme"}
+"model":"NDL-L09","brand":"NDL"}
+"model":"CPH2333","brand":"Oppo"}
+"model":"I2022","brand":"I2022"}
+"model":"V2348","brand":"Vivo"}
+"model":"SM-A156W","brand":"Samsung"}
+"model":"V2342","brand":"Vivo"}
+"model":"Galaxy S20+","brand":"GALAXY"}
+"model":"V2351","brand":"Vivo"}
+"model":"MAR-LX1M","brand":"MAR"}
+"model":"TECNO CE9h","brand":"TECNO"}
+"model":"MP06","brand":"MP06"}
+"model":"CTR-LX1","brand":"CTR"}
+"model":"SM-A037U1","brand":"Samsung"}
+"model":"SM-S926U1","brand":"Samsung"}
+"model":"RMX2020","brand":"Realme"}
+"model":"DCO-LX9","brand":"DCO"}
+"model":"V2109","brand":"Vivo"}
+"model":"Vivo X60","brand":"Vivo"}
+"model":"V2237","brand":"Vivo"}
+"model":"V10","brand":"Vivo"}
+"model":"CPH2423","brand":"Oppo"}
+"model":"Redmi Note 5","brand":"Xiaomi"}
+"model":"Mi A2 Lite","brand":"Xiaomi"}
+"model":"S110","brand":"S110"}
+"model":"SM-T225N","brand":"Samsung"}
+"model":"SM-S901U1","brand":"Samsung"}
+"model":"BE2028","brand":"BE2028"}
+"model":"Infinix X6816D","brand":"INFINIX"}
+"model":"CPH2653","brand":"Oppo"}
+"model":"EML-AL00","brand":"EML"}
+"model":"SM-G960U1","brand":"Samsung"}
+"model":"CPH2495","brand":"Oppo"}
+"model":"SM-M556E","brand":"Samsung"}
+"model":"SM-A516V","brand":"Samsung"}
+"model":"CPH2059","brand":"Oppo"}
+"model":"SM-A156M","brand":"Samsung"}
+"model":"CPH2293","brand":"Oppo"}
+"model":"TECNO BE8","brand":"TECNO"}
+"model":"V2317","brand":"Vivo"}
+"model":"VNE-N41","brand":"Vivo"}
+"model":"Infinix X689D","brand":"INFINIX"}
+"model":"2201117TI","brand":"2201117TI"}
+"model":"SM-G986U1","brand":"Samsung"}
+"model":"CPH2109","brand":"Oppo"}
+"model":"PHP110","brand":"PHP110"}
+"model":"V2116","brand":"Vivo"}
+"model":"M2103K19C","brand":"M2103K19C"}
+"model":"TECNO BF7n","brand":"TECNO"}
+"model":"M2101K9AG","brand":"M2101K9AG"}
+"model":"SM-G981U1","brand":"Samsung"}
+"model":"TECNO CL7","brand":"TECNO"}
+"model":"WAS-LX1","brand":"WAS"}
+"model":"TECNO LI7","brand":"TECNO"}
+"model":"SM-T819","brand":"Samsung"}
+"model":"SM-F956W","brand":"Samsung"}
+"model":"TECNO LI9","brand":"TECNO"}
+"model":"TAS-AL00","brand":"TAS"}
+"model":"REA-AN00","brand":"REA"}
+"model":"DRA-LX2","brand":"DRA"}
+"model":"PEQM00","brand":"PEQM00"}
+"model":"24117RN76L","brand":"24117RN76L"}
+"model":"V2055","brand":"Vivo"}
+"model":"Pixel 4","brand":"Google"}
+"model":"V2318","brand":"Vivo"}
+"model":"2112123AG","brand":"2112123AG"}
+"model":"Swift 2 Plus","brand":"SWIFT"}
+"model":"SM-A042F","brand":"Samsung"}
+"model":"2201116PI","brand":"2201116PI"}
+"model":"SM-A600FN","brand":"Samsung"}
+"model":"M2011K2C","brand":"M2011K2C"}
+"model":"RMX3761","brand":"Realme"}
+"model":"DN2101","brand":"DN2101"}
+"model":"ZB555KL","brand":"ZB555KL"}
+"model":"24115RA8EG","brand":"24115RA8EG"}
+"model":"TECNO CG6j","brand":"TECNO"}
+"model":"SM-A536W","brand":"Samsung"}
+"model":"MAO-LX9N","brand":"MAO"}
+"model":"TECNO KG7n","brand":"TECNO"}
+"model":"RMX5000","brand":"Realme"}
+"model":"CPH2629","brand":"Oppo"}
+"model":"TMAF025G","brand":"TMAF025G"}
+"model":"2409BRN2CA","brand":"2409BRN2CA"}
+"model":"V2507","brand":"Vivo"}
+"model":"DBY-W09","brand":"DBY"}
+"model":"M2007J17G","brand":"M2007J17G"}
+"model":"I2217","brand":"I2217"}
+"model":"BV4900Pro","brand":"BV4900PRO"}
+"model":"SM-S9210","brand":"Samsung"}
+"model":"Infinix X680F","brand":"INFINIX"}
+"model":"EBG-AN10","brand":"EBG"}
+"model":"Infinix X6816","brand":"INFINIX"}
+"model":"CPH2551","brand":"Oppo"}
+"model":"V2238","brand":"Vivo"}
+"model":"A142","brand":"A142"}
+"model":"TECNO KJ5","brand":"TECNO"}
+"model":"SM-G9980","brand":"Samsung"}
+"model":"SM-F415F","brand":"Samsung"}
+"model":"RMX3392","brand":"Realme"}
+"model":"BV5900","brand":"BV5900"}
+"model":"22101316I","brand":"22101316I"}
+"model":"K15_Plus","brand":"K15"}
+"model":"HBP-LX9","brand":"HBP"}
+"model":"SM-S936U","brand":"Samsung"}
+"model":"SM-T870","brand":"Samsung"}
+"model":"M2002J9G","brand":"M2002J9G"}
+"model":"ASUS_I003DD","brand":"Asus"}
+"model":"TECNO KE5","brand":"TECNO"}
+"model":"JAT-L29","brand":"JAT"}
+"model":"Redmi 6","brand":"Xiaomi"}
+"model":"2109119DI","brand":"2109119DI"}
+"model":"SM-G965N","brand":"Samsung"}
+"model":"V2045","brand":"Vivo"}
+"model":"D115","brand":"D115"}
+"model":"ELN-L09","brand":"ELN"}
+"model":"SM-N9860","brand":"Samsung"}
+"model":"LE2127","brand":"OnePlus"}
+"model":"SM-G998U1","brand":"Samsung"}
+"model":"Infinix X6532","brand":"INFINIX"}
+"model":"WTCELERO5G","brand":"WTCELERO5G"}
+"model":"2201116SI","brand":"2201116SI"}
+"model":"TECNO CG7n","brand":"TECNO"}
+"model":"EML-L29","brand":"EML"}
+"model":"SM-S711U1","brand":"Samsung"}
+"model":"SM-X205","brand":"Samsung"}
+"model":"CPH2491","brand":"Oppo"}
+"model":"SM-M045F","brand":"Samsung"}
+"model":"SM-N981B","brand":"Samsung"}
+"model":"WP9","brand":"WP9"}
+"model":"RMX3783","brand":"Realme"}
+"model":"2312DRAABG","brand":"2312DRAABG"}
+"model":"C12 Plus","brand":"C12"}
+"model":"TECNO BG7","brand":"TECNO"}
+"model":"CPH1933","brand":"Oppo"}
+"model":"V2312","brand":"Vivo"}
+"model":"SM-G550FY","brand":"Samsung"}
+"model":"SM-N975U","brand":"Samsung"}
+"model":"V2249","brand":"Vivo"}
+"model":"2407FPN8EG","brand":"2407FPN8EG"}
+"model":"MI 8","brand":"Xiaomi"}
+"model":"SM-A366E","brand":"Samsung"}
+"model":"CPH2531","brand":"Oppo"}
+"model":"V2231","brand":"Vivo"}
+"model":"Infinix X6711","brand":"INFINIX"}
+"model":"SM-A750FN","brand":"Samsung"}
+"model":"LM-T600","brand":"LG"}
+"model":"CPH2127","brand":"Oppo"}
+"model":"CPH2697","brand":"Oppo"}
+"model":"SM-S156V","brand":"Samsung"}
+"model":"SM-A205GN","brand":"Samsung"}
+"model":"GOA-LX9","brand":"GOA"}
+"model":"Pixel 9a","brand":"Google"}
+"model":"SM-A115U","brand":"Samsung"}
+"model":"22041219PI","brand":"22041219PI"}
+"model":"SM-A326W","brand":"Samsung"}
+"model":"LIV 3S LTE","brand":"LIV"}
+"model":"T614WS","brand":"T614WS"}
+"model":"24048RN6CG","brand":"24048RN6CG"}
+"model":"NEW 12","brand":"NEW"}
+"model":"M2104K10AC","brand":"M2104K10AC"}
+"model":"CPH2591","brand":"Oppo"}
+"model":"ALT-LX2","brand":"ALT"}
+"model":"Reno 5","brand":"RENO"}
+"model":"Pixel 4a 5G","brand":"Google"}
+"model":"24069PC21I","brand":"24069PC21I"}
+"model":"AGS-L09","brand":"AGS"}
+"model":"V2153","brand":"Vivo"}
+"model":"SM-F741U","brand":"Samsung"}
+"model":"2201117SG","brand":"2201117SG"}
+"model":"SM-G981W","brand":"Samsung"}
+"model":"AC2003","brand":"AC2003"}
+"model":"V2352","brand":"Vivo"}
+"model":"SM-A8000","brand":"Samsung"}
+"model":"SM-E556B","brand":"Samsung"}
+"model":"RMX2195","brand":"Realme"}
+"model":"LND-L29","brand":"LND"}
+"model":"XQ-CQ72","brand":"XQ"}
+"model":"SM-A135U","brand":"Samsung"}
+"model":"CPH2421","brand":"Oppo"}
+"model":"SM-A136B","brand":"Samsung"}
+"model":"SM-A146B","brand":"Samsung"}
+"model":"SM-A115W","brand":"Samsung"}
+"model":"V2322","brand":"Vivo"}
+"model":"i68","brand":"I68"}
+"model":"ASUS_I002D","brand":"Asus"}
+"model":"SM-A300F","brand":"Samsung"}
+"model":"Mi 10","brand":"Xiaomi"}
+"model":"V2356","brand":"Vivo"}
+"model":"CPH2577","brand":"Oppo"}
+"model":"SM-A3560","brand":"Samsung"}
+"model":"CPH2437","brand":"Oppo"}
+"model":"SM-J337T","brand":"Samsung"}
+"model":"SM-M325F","brand":"Samsung"}
+"model":"WP7","brand":"WP7"}
+"model":"M1901F7BE","brand":"Xiaomi"}
+"model":"XQ-DC72","brand":"XQ"}
+"model":"SM-E346B","brand":"Samsung"}
+"model":"Lenovo TB-J606L","brand":"Lenovo"}
+"model":"SM-A135M","brand":"Samsung"}
+"model":"SM-G781W","brand":"Samsung"}
+"model":"CPH2235","brand":"Oppo"}
+"model":"SHARK 9","brand":"SHARK"}
+"model":"RMX3939","brand":"Realme"}
+"model":"TECNO CC9","brand":"TECNO"}
+"model":"Infinix X665B","brand":"INFINIX"}
+"model":"SM-A205U1","brand":"Samsung"}
+"model":"WP16","brand":"WP16"}
+"model":"CPH2607","brand":"Oppo"}
+"model":"RMX3360","brand":"Realme"}
+"model":"P670","brand":"P670"}
+"model":"9183W","brand":"9183W"}
+"model":"Air1 Ultra+","brand":"AIR1"}
+"model":"SM-A525M","brand":"Samsung"}
+"model":"SM-A366U1","brand":"Samsung"}
+"model":"Infinix X6880","brand":"INFINIX"}
+"model":"RMX3265","brand":"Realme"}
+"model":"KINGKONG_AX","brand":"KINGKONG"}
+"model":"WOD-LX1","brand":"WOD"}
+"model":"A203SO","brand":"A203SO"}
+"model":"RMX3785","brand":"Realme"}
+"model":"CPH2305","brand":"Oppo"}
+"model":"2406ERN9CI","brand":"2406ERN9CI"}
+"model":"vivo 1915","brand":"Vivo"}
+"model":"STK-L22","brand":"STK"}
+"model":"BTK-W09","brand":"BTK"}
+"model":"V2407","brand":"Vivo"}
+"model":"V2432","brand":"Vivo"}
+"model":"BV6000_RU","brand":"BV6000"}
+"model":"SM-N960U1","brand":"Samsung"}
+"model":"LM-V350","brand":"LG"}
+"model":"I2018","brand":"I2018"}
+"model":"TECNO BF6","brand":"TECNO"}
+"model":"SCG13","brand":"SCG13"}
+"model":"CPH2415","brand":"Oppo"}
+"model":"RMX3921","brand":"Realme"}
+"model":"RMX3551","brand":"Realme"}
+"model":"ASUS_X01BDA","brand":"Asus"}
+"model":"BOLD K50","brand":"BOLD"}
+"model":"21061119BI","brand":"21061119BI"}
+"model":"TAB-8US2","brand":"TAB"}
+"model":"NTN-L22","brand":"NTN"}
+"model":"CPH2581","brand":"Oppo"}
+"model":"Air1 Ultra","brand":"AIR1"}
+"model":"V2069","brand":"Vivo"}
+"model":"V2329A","brand":"Vivo"}
+"model":"Pixel 3","brand":"Google"}
+"model":"V2043_21","brand":"Vivo"}
+"model":"SM-A716U","brand":"Samsung"}
+"model":"CDY-NX9A","brand":"CDY"}
+"model":"Redmi 4X","brand":"Xiaomi"}
+"model":"OXF-AN10","brand":"OXF"}
+"model":"vivo 2015","brand":"Vivo"}
+"model":"V2315","brand":"Vivo"}
+"model":"B160V","brand":"B160V"}
+"model":"SM-S926W","brand":"Samsung"}
+"model":"LYA-L29","brand":"LYA"}
+"model":"LIO-L29","brand":"LIO"}
+"model":"Infinix X682B","brand":"INFINIX"}
+"model":"V2110","brand":"Vivo"}
+"model":"LE2117","brand":"OnePlus"}
+"model":"A202SH","brand":"A202SH"}
+"model":"24115RA8EI","brand":"24115RA8EI"}
+"model":"TECNO CD6","brand":"TECNO"}
+"model":"S40","brand":"S40"}
+"model":"V2403","brand":"Vivo"}
+"model":"CPH2357","brand":"Oppo"}
+"model":"I2306","brand":"I2306"}
+"model":"RNE-L21","brand":"RNE"}
+"model":"ALT-LX1","brand":"ALT"}
+"model":"KB2007","brand":"OnePlus"}
+"model":"220233L2I","brand":"220233L2I"}
+"model":"RMX3750","brand":"Realme"}
+"model":"CPH2285","brand":"Oppo"}
+"model":"SM-T725","brand":"Samsung"}
+"model":"VOG-L09","brand":"Vivo"}
+"model":"vivo Y75A","brand":"Vivo"}
+"model":"23028RA60L","brand":"23028RA60L"}
+"model":"BAH4-L09","brand":"BAH4"}
+"model":"L16 Max","brand":"L16"}
+"model":"K28","brand":"K28"}
+"model":"CPH2449","brand":"Oppo"}
+"model":"WAVE 8","brand":"WAVE"}
+"model":"LLY-LX2","brand":"LLY"}
+"model":"Galaxy S23 FE","brand":"GALAXY"}
+"model":"BBE100-2","brand":"BBE100"}
+"model":"C3600","brand":"C3600"}
+"model":"24090RA29G","brand":"24090RA29G"}
+"model":"SM-G930F","brand":"Samsung"}
+"model":"LAVA LXX504","brand":"LAVA"}
+"model":"Lenovo YT-J706X","brand":"Lenovo"}
+"model":"V2046","brand":"Vivo"}
+"model":"Redmi 5","brand":"Xiaomi"}
+"model":"M2010J19CI","brand":"M2010J19CI"}
+"model":"6159K","brand":"6159K"}
+"model":"CPH2359","brand":"Oppo"}
+"model":"LE2100","brand":"OnePlus"}
+"model":"SM-E146B","brand":"Samsung"}
+"model":"V2060","brand":"Vivo"}
+"model":"KOB2-L09","brand":"KOB2"}
+"model":"NX591J","brand":"NX591J"}
+"model":"BISON","brand":"BISON"}
+"model":"WAS-TL10","brand":"WAS"}
+"model":"ADT-AN00","brand":"ADT"}
+"model":"WP5 Pro","brand":"WP5"}
+"model":"Mi A3","brand":"Xiaomi"}
+"model":"CPH2611","brand":"Oppo"}
+"model":"SNE-LX1","brand":"SNE"}
+"model":"XQ-AS52","brand":"XQ"}
+"model":"NEXG N8","brand":"NEXG"}
+"model":"I4193","brand":"I4193"}
+"model":"Infinix X6871","brand":"INFINIX"}
+"model":"CPH2553","brand":"Oppo"}
+"model":"24075RP89G","brand":"24075RP89G"}
+"model":"SM-G990U1","brand":"Samsung"}
+"model":"23073RPBFG","brand":"23073RPBFG"}
+"model":"SM-G970W","brand":"Samsung"}
+"model":"CPH2729","brand":"Oppo"}
+"model":"HMA-L29","brand":"HMA"}
+"model":"2311DRN14I","brand":"2311DRN14I"}
+"model":"V2146","brand":"Vivo"}
+"model":"TECNO KL5n","brand":"TECNO"}
+"model":"2312BPC51H","brand":"2312BPC51H"}
+"model":"VIVO Y17","brand":"Vivo"}
+"model":"SM-A526W","brand":"Samsung"}
+"model":"SM-G986W","brand":"Samsung"}
+"model":"Xperia 10 II","brand":"XPERIA"}
+"model":"23113RKC6G","brand":"23113RKC6G"}
+"model":"SM-J720F","brand":"Samsung"}
+"model":"TB330XU","brand":"TB330XU"}
+"model":"RMX5033","brand":"Realme"}
+"model":"WP21","brand":"WP21"}
+"model":"DNP-NX9","brand":"DNP"}
+"model":"TECNO AD8","brand":"TECNO"}
+"model":"A200 Pro","brand":"A200"}
+"model":"LLY-NX3","brand":"LLY"}
+"model":"2312DRAABI","brand":"2312DRAABI"}
+"model":"SN339D-SMT","brand":"SN339D"}
+"model":"SM-F731U1","brand":"Samsung"}
+"model":"SM-S916W","brand":"Samsung"}
+"model":"SM-A505W","brand":"Samsung"}
+"model":"HMD Pulse Plus","brand":"HMD"}
+"model":"MX2","brand":"MX2"}
+"model":"SM-A037U","brand":"Samsung"}
+"model":"ZE520KL","brand":"ZE520KL"}
+"model":"CPH2413","brand":"Oppo"}
+"model":"Infinix X6812","brand":"INFINIX"}
+"model":"RBN-NX1","brand":"RBN"}
+"model":"CMA-LX2","brand":"CMA"}
+"model":"SA55 2GB/16GB 2400mAh GMS","brand":"SA55"}
+"model":"SM-A156E","brand":"Samsung"}
+"model":"CPH1923","brand":"Oppo"}
+"model":"vivo Y83","brand":"Vivo"}
+"model":"23049PCD8I","brand":"23049PCD8I"}
+"model":"Mi 11","brand":"Xiaomi"}
+"model":"PJZ110","brand":"PJZ110"}
+"model":"Note 10","brand":"NOTE"}
+"model":"Impress_City","brand":"IMPRESS"}
+"model":"HD1913","brand":"OnePlus"}
+"model":"SM-T580","brand":"Samsung"}
+"model":"CPH2341","brand":"Oppo"}
+"model":"Reno 6","brand":"RENO"}
+"model":"BAL-L49","brand":"BAL"}
+"model":"RMX2027","brand":"Realme"}
+"model":"A142P","brand":"A142P"}
+"model":"SM-J600FN","brand":"Samsung"}
+"model":"SM-S906N","brand":"Samsung"}
+"model":"CPH2619","brand":"Oppo"}
+"model":"V2115","brand":"Vivo"}
+"model":"SP65_66440","brand":"SP65"}
+"model":"BV9200","brand":"BV9200"}
+"model":"SM-G998W","brand":"Samsung"}
+"model":"M2012K11AI","brand":"M2012K11AI"}
+"model":"V2238A","brand":"Vivo"}
+"model":"FNE-AN00","brand":"FNE"}
+"model":"SM-S9110","brand":"Samsung"}
+"model":"T602DL","brand":"T602DL"}
+"model":"SA50_21620","brand":"SA50"}
+"model":"SM-F741U1","brand":"Samsung"}
+"model":"22031116BG","brand":"22031116BG"}
+"model":"MI MAX 2","brand":"Xiaomi"}
+"model":"V2025","brand":"Vivo"}
+"model":"P11","brand":"P11"}
+"model":"SM-E426B","brand":"Samsung"}
+"model":"W-K560-ID","brand":"W"}
+"model":"Infinix X687B","brand":"INFINIX"}
+"model":"23076PC4BI","brand":"23076PC4BI"}
+"model":"A96","brand":"A96"}
+"model":"V2321","brand":"Vivo"}
+"model":"RMX3944","brand":"Realme"}
+"model":"SM-F956N","brand":"Samsung"}
+"model":"INOI 5 Lite 2021","brand":"INOI"}
+"model":"ANY-LX2","brand":"ANY"}
+"model":"Infinix X6739","brand":"INFINIX"}
+"model":"Lenovo TB-J606F","brand":"Lenovo"}
+"model":"HBN-LX9","brand":"HBN"}
+"model":"V2331","brand":"Vivo"}
+"model":"SM-T867U","brand":"Samsung"}
+"model":"SM-F9460","brand":"Samsung"}
+"model":"CPH1917","brand":"Oppo"}
+"model":"Infinix X680B","brand":"INFINIX"}
+"model":"23100RN82L","brand":"23100RN82L"}
+"model":"Redmi Note 4","brand":"Xiaomi"}
+"model":"SM-A530W","brand":"Samsung"}
+"model":"SM-S166V","brand":"Samsung"}
+"model":"SM-G7810","brand":"Samsung"}
+"model":"SM-S9380","brand":"Samsung"}
+"model":"CPH2371","brand":"Oppo"}
+"model":"V2204","brand":"Vivo"}
+"model":"V2338","brand":"Vivo"}
+"model":"WP22","brand":"WP22"}
+"model":"SM-A205U","brand":"Samsung"}
+"model":"Infinix X663B","brand":"INFINIX"}
+"model":"A11 Pro Max","brand":"A11"}
+"model":"SM-A515W","brand":"Samsung"}
+"model":"22041216I","brand":"22041216I"}
+"model":"SM-A125U","brand":"Samsung"}
+"model":"6102D","brand":"6102D"}
+"model":"XQ-DC54","brand":"XQ"}
+"model":"CPH2513","brand":"Oppo"}
+"model":"V2066","brand":"Vivo"}
+"model":"SHARK PRS-H0","brand":"SHARK"}
+"model":"M2101K6I","brand":"M2101K6I"}
+"model":"vivo 1907_19","brand":"Vivo"}
+"model":"SM-G975U1","brand":"Samsung"}
+"model":"SM-A566E","brand":"Samsung"}
+"model":"CPH2271","brand":"Oppo"}
+"model":"22041219I","brand":"22041219I"}
+"model":"V2059","brand":"Vivo"}
+"model":"SM-A516N","brand":"Samsung"}
+"model":"SM-A426B","brand":"Samsung"}
+"model":"Mi 9 SE","brand":"Xiaomi"}
+"model":"V2108","brand":"Vivo"}
+"model":"MI MAX 3","brand":"Xiaomi"}
+"model":"Galaxy A52","brand":"GALAXY"}
+"model":"Lenovo TB-8504X","brand":"Lenovo"}
+"model":"SM-F956U","brand":"Samsung"}
+"model":"RMX1927","brand":"Realme"}
+"model":"H4311","brand":"H4311"}
+"model":"VNA-LX2","brand":"Vivo"}
+"model":"I2011","brand":"I2011"}
+"model":"Z2350","brand":"Z2350"}
+"model":"RMX3660","brand":"Realme"}

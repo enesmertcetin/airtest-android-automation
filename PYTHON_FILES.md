@@ -1,0 +1,22 @@
+# Python Files
+
+- `4 temmuz 2 telefon yedek.air/4 temmuz 2 telefon yedek.py` -> `python-docs/4 temmuz 2 telefon yedek.air/4 temmuz 2 telefon yedek.md`
+- `a.air/a.py` -> `python-docs/a.air/a.md`
+- `acıyoryedek.air/acıyoryedek.py` -> `python-docs/acıyoryedek.air/acıyoryedek.md`
+- `buacti.air/buacti.py` -> `python-docs/buacti.air/buacti.md`
+- `cihazsecmeli.air/ana.py` -> `python-docs/cihazsecmeli.air/ana.md`
+- `cihazsecmeli.air/cihazsecmeli.py` -> `python-docs/cihazsecmeli.air/cihazsecmeli.md`
+- `cihazsecmeli.air/gui.py` -> `python-docs/cihazsecmeli.air/gui.md`
+- `cokspoof.air/cokspoof.py` -> `python-docs/cokspoof.air/cokspoof.md`
+- `insansi.air/insansi.py` -> `python-docs/insansi.air/insansi.md`
+- `insansi-proxyli.air/insansi-proxyli.py` -> `python-docs/insansi-proxyli.air/insansi-proxyli.md`
+- `insansi-yazan-kiwi.air/insansi-yazan-kiwi.py` -> `python-docs/insansi-yazan-kiwi.air/insansi-yazan-kiwi.md`
+- `insansi-yazan-kiwi.air/test.py` -> `python-docs/insansi-yazan-kiwi.air/test.md`
+- `kiwi-proxyli.air/kiwi-proxyli.py` -> `python-docs/kiwi-proxyli.air/kiwi-proxyli.md`
+- `klavyeetest.air/klavyeetest.py` -> `python-docs/klavyeetest.air/klavyeetest.md`
+- `samsung.air/samsung.py` -> `python-docs/samsung.air/samsung.md`
+- `samsung-chrome-smsli.air/samsung-chrome-smsli.py` -> `python-docs/samsung-chrome-smsli.air/samsung-chrome-smsli.md`
+- `son yedek.air/son yedek.py` -> `python-docs/son yedek.air/son yedek.md`
+- `untitled.air/untitled.py` -> `python-docs/untitled.air/untitled.md`
+- `windows.air/windows.py` -> `python-docs/windows.air/windows.md`
+- `xiaomi.air/xiaomi.py` -> `python-docs/xiaomi.air/xiaomi.md`
